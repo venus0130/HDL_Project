@@ -1,0 +1,94 @@
+Loading db file '/cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : thumb
+Version: T-2022.03
+Date   : Mon Nov 10 18:35:16 2025
+****************************************
+
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: segmented
+
+Design        Wire Load Model            Library
+------------------------------------------------
+thumb                  ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+IF_stage               ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+ID_stage               ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage               ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+WB_stage               ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_0    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_1    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_2    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_3    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_0    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_4    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_5    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_1    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_2    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_3    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_4    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_5    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_6    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_7    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_8    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_9    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_10   ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_6    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_7    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_11   ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_12   ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_13   ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_add_14   ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+IF_stage_DW01_add_0_DW01_add_15
+                       ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_8    ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW_mult_uns_1 ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+EX_stage_DW01_sub_11   ZeroWireload      N16ADFP_StdCellss0p72vm40c_ccs
+
+
+Global Operating Voltage = 0.72 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   1.7698 mW   (88%)
+  Net Switching Power  = 232.2190 uW   (12%)
+                         ---------
+Total Dynamic Power    =   2.0020 mW  (100%)
+
+Cell Leakage Power     =   2.8899 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      1.6088            0.0000            0.0000            0.0000  (   0.00%)  i
+register       2.7750e-02        1.6029e-02          461.7227            1.6531  (  82.45%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.1332            0.2162        2.4281e+03            0.3518  (  17.55%)
+--------------------------------------------------------------------------------------------------
+Total              1.7698 mW         0.2322 mW     2.8898e+03 nW         2.0049 mW
+1

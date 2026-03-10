@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : hw2_pipe
+Version: T-2022.03
+Date   : Tue Oct 21 19:39:25 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: u_s1/c_q_reg_4_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_s2/d_q_reg_14_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hw2_pipe           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_s1/c_q_reg_4_/CP (DFCNQD2BWP16P90LVT)               0.0000     0.0000 r
+  u_s1/c_q_reg_4_/Q (DFCNQD2BWP16P90LVT)                0.0393     0.0393 f
+  u_s1/c_q[4] (stage1_addsub)                           0.0000     0.0393 f
+  u_s2/c_d[4] (stage2_mul)                              0.0000     0.0393 f
+  u_s2/mult_82/b[4] (stage2_mul_DW_mult_uns_0)          0.0000     0.0393 f
+  u_s2/mult_82/U167/ZN (INVD1BWP16P90LVT)               0.0148     0.0541 r
+  u_s2/mult_82/U146/ZN (NR2D1BWP16P90LVT)               0.0136     0.0677 f
+  u_s2/mult_82/U140/S (FA1D1BWP16P90LVT)                0.0419     0.1096 r
+  u_s2/mult_82/U52/S (FA1D1BWP16P90LVT)                 0.0385     0.1481 f
+  u_s2/mult_82/U163/CO (FA1D1BWP16P90LVT)               0.0286     0.1767 f
+  u_s2/mult_82/U162/CO (FA1D1BWP16P90LVT)               0.0276     0.2043 f
+  u_s2/mult_82/U145/CO (FA1D1BWP16P90LVT)               0.0276     0.2320 f
+  u_s2/mult_82/U158/CO (FA1D1BWP16P90LVT)               0.0276     0.2596 f
+  u_s2/mult_82/U176/CO (FA1D1BWP16P90LVT)               0.0276     0.2872 f
+  u_s2/mult_82/U7/CO (FA1D1BWP16P90LVT)                 0.0276     0.3148 f
+  u_s2/mult_82/U156/CO (FA1D1BWP16P90LVT)               0.0276     0.3425 f
+  u_s2/mult_82/U144/CO (FA1D1BWP16P90LVT)               0.0287     0.3712 f
+  u_s2/mult_82/U154/ZN (ND2D1BWP16P90LVT)               0.0126     0.3838 r
+  u_s2/mult_82/U142/ZN (ND3D4BWP16P90LVT)               0.0119     0.3958 f
+  u_s2/mult_82/U141/CO (FA1D4BWP16P90LVT)               0.0196     0.4153 f
+  u_s2/mult_82/U2/S (FA1D1BWP16P90LVT)                  0.0374     0.4528 r
+  u_s2/mult_82/product[14] (stage2_mul_DW_mult_uns_0)   0.0000     0.4528 r
+  u_s2/d_q_reg_14_/D (DFCNQD2BWP16P90LVT)               0.0000     0.4528 r
+  data arrival time                                                0.4528
+
+  clock clk (rise edge)                                 0.4725     0.4725
+  clock network delay (ideal)                           0.0000     0.4725
+  u_s2/d_q_reg_14_/CP (DFCNQD2BWP16P90LVT)              0.0000     0.4725 r
+  library setup time                                   -0.0146     0.4579
+  data required time                                               0.4579
+  --------------------------------------------------------------------------
+  data required time                                               0.4579
+  data arrival time                                               -0.4528
+  --------------------------------------------------------------------------
+  slack (MET)                                                      0.0052
+
+
+1

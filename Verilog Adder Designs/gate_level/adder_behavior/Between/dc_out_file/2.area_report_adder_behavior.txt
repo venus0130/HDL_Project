@@ -1,0 +1,45 @@
+ 
+****************************************
+Report : area
+Design : adder_behavior
+Version: V-2023.12
+Date   : Thu Oct  9 17:05:23 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                          262
+Number of nets:                           491
+Number of cells:                          263
+Number of combinational cells:            261
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                         37
+Number of references:                       3
+
+Combinational area:                 77.397122
+Buf/Inv area:                        5.754240
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    77.397122
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------------
+adder_behavior                      77.3971    100.0    0.2592     0.0000  0.0000  adder_behavior
+add_0_root_add_0_root_add_11_2      50.4922     65.2   50.4922     0.0000  0.0000  adder_behavior_DW01_add_5
+add_1_root_add_0_root_add_11_2      26.6458     34.4   26.6458     0.0000  0.0000  adder_behavior_DW01_add_4
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------------
+Total                                                  77.3971     0.0000  0.0000
+
+1

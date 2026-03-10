@@ -1,0 +1,50 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : thumb
+Version: T-2022.03
+Date   : Tue Nov 11 16:44:12 2025
+****************************************
+
+Operating Conditions: ff0p88v125c   Library: N16ADFP_StdCellff0p88v125c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: u_if/IF_PC_reg_0_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_id/ID_PC_reg_0_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  thumb              ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.2000     0.2000
+  u_if/IF_PC_reg_0_/CP (DFCNQD2BWP16P90LVT)             0.0000     0.2000 r
+  u_if/IF_PC_reg_0_/Q (DFCNQD2BWP16P90LVT)              0.0623     0.2623 f
+  u_if/IF_PC[0] (IF_stage)                              0.0000     0.2623 f
+  u_id/IF_PC[0] (ID_stage)                              0.0000     0.2623 f
+  u_id/ID_PC_reg_0_/D (DFCNQD2BWP16P90LVT)              0.0000     0.2623 f
+  data arrival time                                                0.2623
+
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.2000     0.2000
+  clock uncertainty                                     0.0200     0.2200
+  u_id/ID_PC_reg_0_/CP (DFCNQD2BWP16P90LVT)             0.0000     0.2200 r
+  library hold time                                     0.0293     0.2493
+  data required time                                               0.2493
+  --------------------------------------------------------------------------
+  data required time                                               0.2493
+  data arrival time                                               -0.2623
+  --------------------------------------------------------------------------
+  slack (MET)                                                      0.0130
+
+
+1

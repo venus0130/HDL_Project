@@ -1,0 +1,176 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Thu Nov 13 12:46:05 2025                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.17-s075_1 (64bit) 03/15/2023 11:17 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.17-s075_1 NR230308-2354/21_17-UB (database version 18.20.604) {superthreading v2.17}
+#@(#)CDS: AAE 21.17-s026 (64bit) 03/15/2023 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.17-s025_1 () Mar 14 2023 11:00:06 ( )
+#@(#)CDS: SYNTECH 21.17-s007_1 () Feb 20 2023 06:56:35 ( )
+#@(#)CDS: CPE v21.17-s068
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s939 (64bit) Wed Nov 9 09:34:24 PST 2022 (Linux 3.10.0-693.el7.x86_64)
+
+read_db dbs/finish.enc
+gui_select -point {-15.03150 154.37100}
+gui_select -point {104.61650 135.96350}
+gui_select -point {-164.37750 363.70350}
+set_layer_preference VIA0 -is_visible 0
+set_layer_preference M1 -is_visible 0
+set_layer_preference VIA3 -is_visible 0
+gui_select -rect {124.81000 115.51550 123.07450 114.79200}
+set_layer_preference RV -is_visible 0
+set_layer_preference AP -is_visible 0
+set_layer_preference VIA9 -is_visible 0
+set_layer_preference M10 -is_visible 0
+set_layer_preference M9 -is_visible 0
+set_layer_preference VIA8 -is_visible 0
+set_layer_preference M4 -is_visible 0
+set_layer_preference VIA4 -is_visible 0
+set_layer_preference M5 -is_visible 0
+set_layer_preference VIA5 -is_visible 0
+set_layer_preference M6 -is_visible 0
+set_layer_preference VIA6 -is_visible 0
+set_layer_preference M7 -is_visible 0
+set_layer_preference VIA7 -is_visible 0
+set_layer_preference M8 -is_visible 0
+set_layer_preference VIA3 -is_visible 1
+set_layer_preference M4 -is_visible 1
+set_layer_preference VIA3 -is_visible 0
+set_layer_preference M4 -is_visible 0
+set_layer_preference VIA5 -is_visible 1
+set_layer_preference VIA5 -is_visible 0
+set_layer_preference VIA6 -is_visible 1
+set_layer_preference VIA6 -is_visible 0
+set_layer_preference M7 -is_visible 1
+set_layer_preference M7 -is_visible 0
+set_layer_preference M8 -is_visible 1
+set_layer_preference M8 -is_visible 0
+set_layer_preference VIA8 -is_visible 1
+set_layer_preference VIA8 -is_visible 0
+set_layer_preference M3 -is_visible 0
+set_layer_preference M3 -is_visible 1
+set_layer_preference M3 -is_visible 0
+set_layer_preference M3 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_selectable 0
+set_layer_preference VIA2 -is_selectable 1
+set_layer_preference M3 -is_visible 0
+set_layer_preference M3 -is_visible 1
+set_layer_preference VIA10 -is_visible 0
+set_layer_preference VIA10 -is_visible 1
+set_layer_preference M11 -is_visible 0
+set_layer_preference M11 -is_visible 1
+set_layer_preference M11 -is_visible 0
+set_layer_preference M11 -is_visible 1
+set_layer_preference VIA10 -is_visible 0
+set_layer_preference VIA0 -is_visible 1
+set_layer_preference VIA0 -is_visible 0
+set_layer_preference M1 -is_visible 1
+set_layer_preference M1 -is_visible 0
+set_layer_preference VIA0 -is_visible 1
+set_layer_preference VIA0 -is_visible 0
+set_layer_preference M8 -is_visible 1
+set_layer_preference VIA7 -is_visible 1
+set_layer_preference M8 -is_visible 0
+set_layer_preference VIA7 -is_visible 0
+set_layer_preference M9 -is_visible 1
+set_layer_preference M9 -is_visible 0
+set_layer_preference VIA10 -is_visible 1
+set_layer_preference VIA10 -is_visible 0
+set_layer_preference VIA10 -is_visible 1
+set_layer_preference VIA10 -is_visible 0
+set_layer_preference VIA10 -is_visible 1
+set_layer_preference VIA10 -is_visible 0
+set_layer_preference VIA10 -is_visible 1
+set_layer_preference M3 -is_visible 0
+set_layer_preference M3 -is_visible 1
+set_layer_preference M3 -is_visible 0
+set_layer_preference M3 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference M3 -is_visible 0
+set_layer_preference VIA3 -is_visible 1
+set_layer_preference VIA3 -is_visible 0
+set_layer_preference M4 -is_visible 1
+set_layer_preference M4 -is_visible 0
+set_layer_preference VIA4 -is_visible 1
+set_layer_preference VIA4 -is_visible 0
+set_layer_preference M5 -is_visible 1
+set_layer_preference M5 -is_visible 0
+set_layer_preference M6 -is_visible 1
+set_layer_preference M6 -is_visible 0
+set_layer_preference VIA6 -is_visible 1
+set_layer_preference VIA6 -is_visible 0
+set_layer_preference M7 -is_visible 1
+set_layer_preference M7 -is_visible 0
+set_layer_preference M7 -is_visible 1
+set_layer_preference M7 -is_visible 0
+set_layer_preference VIA7 -is_visible 1
+set_layer_preference VIA7 -is_visible 0
+set_layer_preference M8 -is_visible 1
+set_layer_preference node_overlay -is_visible 1
+set_layer_preference node_overlay -is_visible 0
+set_layer_preference node_track -is_visible 1
+set_layer_preference node_track -is_visible 0
+set_layer_preference VIA0 -is_visible 1
+set_layer_preference VIA0 -is_visible 0
+set_layer_preference M1 -is_visible 1
+set_layer_preference M1 -is_visible 0
+set_layer_preference M1 -is_visible 1
+set_layer_preference VIA0 -is_visible 1
+set_layer_preference M1 -is_visible 0
+set_layer_preference VIA0 -is_visible 0
+set_layer_preference VIA1 -is_selectable 0
+set_layer_preference VIA1 -is_selectable 1
+set_layer_preference VIA1 -is_visible 0
+set_layer_preference M2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference M8 -is_visible 0
+set_layer_preference VIA1 -is_visible 1
+set_layer_preference M2 -is_visible 1
+set_layer_preference M2 -is_visible 0
+set_layer_preference M2 -is_visible 1
+set_layer_preference M3 -is_visible 1
+set_layer_preference M3 -is_visible 0
+set_layer_preference M3 -is_visible 1
+set_layer_preference M3 -is_visible 0
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference VIA2 -is_visible 0
+set_layer_preference VIA2 -is_visible 1
+set_layer_preference M3 -is_visible 1
+set_layer_preference VIA3 -is_visible 1
+set_layer_preference M4 -is_visible 1
+set_layer_preference VIA4 -is_visible 1
+set_layer_preference M5 -is_visible 1
+set_layer_preference VIA5 -is_visible 1
+set_layer_preference M6 -is_visible 1
+set_layer_preference VIA6 -is_visible 1
+set_layer_preference M7 -is_visible 1
+set_layer_preference VIA7 -is_visible 1
+set_layer_preference M8 -is_visible 1
+set_layer_preference VIA8 -is_visible 1
+set_layer_preference M9 -is_visible 1
+set_layer_preference VIA9 -is_visible 1
+set_layer_preference M10 -is_visible 1
+set_layer_preference AP -is_visible 1
+set_layer_preference RV -is_visible 1
+set_layer_preference M1 -is_visible 1
+set_layer_preference VIA0 -is_visible 1
+gui_select -point {135.76600 129.45750}
+read_db dbs/route.enc

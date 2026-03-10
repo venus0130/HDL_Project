@@ -1,0 +1,74 @@
+ 
+****************************************
+Report : area
+Design : thumb
+Version: T-2022.03
+Date   : Tue Nov 11 16:44:12 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                         3677
+Number of nets:                         15493
+Number of cells:                        11452
+Number of combinational cells:          10686
+Number of sequential cells:               735
+Number of macros/black boxes:               0
+Number of buf/inv:                       2195
+Number of references:                       9
+
+Combinational area:               3811.898987
+Buf/Inv area:                      390.355208
+Noncombinational area:             838.563871
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                  4650.462858
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  -------------------------------
+thumb                             4650.4629    100.0    25.4534     0.0000  0.0000  thumb
+u_ex                              3384.0116     72.8  1910.5633   282.0096  0.0000  EX_stage
+u_ex/add_0_root_add_871_2           32.0890      0.7    32.0890     0.0000  0.0000  EX_stage_DW01_add_4
+u_ex/add_1_root_add_824_2           33.1776      0.7    33.1776     0.0000  0.0000  EX_stage_DW01_add_7
+u_ex/add_825                        25.4016      0.5    25.4016     0.0000  0.0000  EX_stage_DW01_add_6
+u_ex/add_826                        26.6976      0.6    26.6976     0.0000  0.0000  EX_stage_DW01_add_5
+u_ex/add_880_2                      32.0371      0.7    32.0371     0.0000  0.0000  EX_stage_DW01_add_3
+u_ex/add_889                        22.9133      0.5    22.9133     0.0000  0.0000  EX_stage_DW01_add_2
+u_ex/add_892                        26.9050      0.6    26.9050     0.0000  0.0000  EX_stage_DW01_add_1
+u_ex/add_924                        22.4467      0.5    22.4467     0.0000  0.0000  EX_stage_DW01_add_0
+u_ex/mult_917                      492.7911     10.6   492.7911     0.0000  0.0000  EX_stage_DW_mult_uns_0
+u_ex/r917                           32.9184      0.7    32.9184     0.0000  0.0000  EX_stage_DW01_add_14
+u_ex/r918                           25.1424      0.5    25.1424     0.0000  0.0000  EX_stage_DW01_add_13
+u_ex/r919                           25.1424      0.5    25.1424     0.0000  0.0000  EX_stage_DW01_add_12
+u_ex/r983                           23.3798      0.5    23.3798     0.0000  0.0000  EX_stage_DW01_add_11
+u_ex/r989                           27.8899      0.6    27.8899     0.0000  0.0000  EX_stage_DW01_sub_7
+u_ex/r990                           38.0506      0.8    38.0506     0.0000  0.0000  EX_stage_DW01_sub_6
+u_ex/r991                           24.7795      0.5    24.7795     0.0000  0.0000  EX_stage_DW01_add_10
+u_ex/r992                           25.9200      0.6    25.9200     0.0000  0.0000  EX_stage_DW01_add_9
+u_ex/r993                           25.3498      0.5    25.3498     0.0000  0.0000  EX_stage_DW01_add_8
+u_ex/sub_0_root_sub_0_root_sub_940_2   38.4134     0.8   38.4134    0.0000  0.0000  EX_stage_DW01_sub_8
+u_ex/sub_1_root_sub_0_root_sub_940_2   25.0387     0.5   25.0387    0.0000  0.0000  EX_stage_DW01_sub_9
+u_ex/sub_897                        37.8950      0.8    37.8950     0.0000  0.0000  EX_stage_DW01_sub_5
+u_ex/sub_919                        29.7562      0.6    29.7562     0.0000  0.0000  EX_stage_DW01_sub_4
+u_ex/sub_928                        22.3949      0.5    22.3949     0.0000  0.0000  EX_stage_DW01_sub_3
+u_ex/sub_948                        25.8163      0.6    25.8163     0.0000  0.0000  EX_stage_DW01_sub_2
+u_ex/sub_951                        25.6608      0.6    25.6608     0.0000  0.0000  EX_stage_DW01_sub_1
+u_ex/sub_954                        23.4317      0.5    23.4317     0.0000  0.0000  EX_stage_DW01_sub_0
+u_id                               640.3795     13.8   467.0266   173.3530  0.0000  ID_stage
+u_if                               137.0131      2.9    22.3949    91.2384  0.0000  IF_stage
+u_if/r363                           23.3798      0.5    23.3798     0.0000  0.0000  IF_stage_DW01_add_0_DW01_add_15
+u_wb                               463.6051     10.0   171.6422   291.9629  0.0000  WB_stage
+--------------------------------  ---------  -------  ---------  ---------  ------  -------------------------------
+Total                                                 3811.8990   838.5639  0.0000
+
+1

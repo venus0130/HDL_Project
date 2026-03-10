@@ -1,0 +1,86 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : adder_behavior_reg
+Version: V-2023.12
+Date   : Wed Oct  8 19:49:10 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: b[3] (input port clocked by clk)
+  Endpoint: s_reg_31_ (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  adder_behavior_reg ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                               0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  input external delay                                0.000000   0.000000 f
+  b[3] (in)                                           0.000000   0.000000 f
+  add_1_root_add_0_root_add_10_2/B[3] (adder_behavior_reg_DW01_add_4)
+                                                      0.000000   0.000000 f
+  add_1_root_add_0_root_add_10_2/U280/ZN (NR2D4BWP16P90LVT)
+                                                      0.006565   0.006565 r
+  add_1_root_add_0_root_add_10_2/U252/ZN (ND2D1BWP16P90LVT)
+                                                      0.010340   0.016904 f
+  add_1_root_add_0_root_add_10_2/U268/ZN (NR2D1BWP16P90LVT)
+                                                      0.010357   0.027261 r
+  add_1_root_add_0_root_add_10_2/U249/ZN (CKND2D2BWP16P90LVT)
+                                                      0.010332   0.037594 f
+  add_1_root_add_0_root_add_10_2/U279/ZN (INVD1BWP16P90LVT)
+                                                      0.014070   0.051664 r
+  add_1_root_add_0_root_add_10_2/U265/ZN (ND2D1BWP16P90LVT)
+                                                      0.012152   0.063816 f
+  add_1_root_add_0_root_add_10_2/U270/ZN (XNR2D1BWP16P90LVT)
+                                                      0.017891   0.081707 f
+  add_1_root_add_0_root_add_10_2/SUM[18] (adder_behavior_reg_DW01_add_4)
+                                                      0.000000   0.081707 f
+  add_0_root_add_0_root_add_10_2/B[18] (adder_behavior_reg_DW01_add_7)
+                                                      0.000000   0.081707 f
+  add_0_root_add_0_root_add_10_2/U170/ZN (ND2D1BWP16P90LVT)
+                                                      0.011661   0.093367 r
+  add_0_root_add_0_root_add_10_2/U437/ZN (OAI21D2BWP16P90LVT)
+                                                      0.009631   0.102998 f
+  add_0_root_add_0_root_add_10_2/U425/Z (AO21D1BWP16P90LVT)
+                                                      0.017354   0.120352 f
+  add_0_root_add_0_root_add_10_2/U386/ZN (ND2D2BWP16P90LVT)
+                                                      0.006413   0.126766 r
+  add_0_root_add_0_root_add_10_2/U390/ZN (ND2D2BWP16P90LVT)
+                                                      0.010040   0.136806 f
+  add_0_root_add_0_root_add_10_2/U434/ZN (NR2D4BWP16P90LVT)
+                                                      0.012154   0.148960 r
+  add_0_root_add_0_root_add_10_2/U450/Z (OR2D1BWP16P90LVT)
+                                                      0.012619   0.161578 r
+  add_0_root_add_0_root_add_10_2/U420/ZN (ND2D2BWP16P90LVT)
+                                                      0.006952   0.168530 f
+  add_0_root_add_0_root_add_10_2/U572/ZN (XNR2D1BWP16P90LVT)
+                                                      0.016092   0.184622 r
+  add_0_root_add_0_root_add_10_2/SUM[31] (adder_behavior_reg_DW01_add_7)
+                                                      0.000000   0.184622 r
+  s_reg_31_/D (DFQD2BWP16P90LVT)                      0.000000   0.184622 r
+  data arrival time                                              0.184622
+
+  clock clk (rise edge)                               0.198482   0.198482
+  clock network delay (ideal)                         0.000000   0.198482
+  s_reg_31_/CP (DFQD2BWP16P90LVT)                     0.000000   0.198482 r
+  library setup time                                  -0.013837  0.184645
+  data required time                                             0.184645
+  --------------------------------------------------------------------------
+  data required time                                             0.184645
+  data arrival time                                              -0.184622
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.000024
+
+
+1

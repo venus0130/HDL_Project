@@ -1,0 +1,126 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : adder_behavior_reg
+Version: V-2023.12
+Date   : Thu Oct  9 14:21:09 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: ci (input port clocked by clk)
+  Endpoint: co_reg (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  adder_behavior_reg ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                               0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  input external delay                                0.000000   0.000000 r
+  ci (in)                                             0.000000   0.000000 r
+  add_1_root_add_0_root_add_10_2/A[0] (adder_behavior_reg_DW01_add_4)
+                                                      0.000000   0.000000 r
+  add_1_root_add_0_root_add_10_2/U78/ZN (CKND1BWP16P90LVT)
+                                                      0.003313   0.003313 f
+  add_1_root_add_0_root_add_10_2/U80/ZN (NR2D1BWP16P90LVT)
+                                                      0.006722   0.010034 r
+  add_1_root_add_0_root_add_10_2/U109/ZN (ND2D1BWP16P90LVT)
+                                                      0.012162   0.022196 f
+  add_1_root_add_0_root_add_10_2/U117/Z (OR2D1BWP16P90LVT)
+                                                      0.017219   0.039415 f
+  add_1_root_add_0_root_add_10_2/U111/Z (OR2D1BWP16P90LVT)
+                                                      0.016316   0.055731 f
+  add_1_root_add_0_root_add_10_2/U125/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.072032 f
+  add_1_root_add_0_root_add_10_2/U133/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.088331 f
+  add_1_root_add_0_root_add_10_2/U132/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.104631 f
+  add_1_root_add_0_root_add_10_2/U135/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.120931 f
+  add_1_root_add_0_root_add_10_2/U112/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.137231 f
+  add_1_root_add_0_root_add_10_2/U124/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.153531 f
+  add_1_root_add_0_root_add_10_2/U131/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.169831 f
+  add_1_root_add_0_root_add_10_2/U129/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.186131 f
+  add_1_root_add_0_root_add_10_2/U126/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.202431 f
+  add_1_root_add_0_root_add_10_2/U127/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.218731 f
+  add_1_root_add_0_root_add_10_2/U128/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.235031 f
+  add_1_root_add_0_root_add_10_2/U119/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.251330 f
+  add_1_root_add_0_root_add_10_2/U120/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.267630 f
+  add_1_root_add_0_root_add_10_2/U121/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.283930 f
+  add_1_root_add_0_root_add_10_2/U122/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.300230 f
+  add_1_root_add_0_root_add_10_2/U123/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.316530 f
+  add_1_root_add_0_root_add_10_2/U118/Z (OR2D1BWP16P90LVT)
+                                                      0.016649   0.333180 f
+  add_1_root_add_0_root_add_10_2/U130/Z (OR2D1BWP16P90LVT)
+                                                      0.016432   0.349611 f
+  add_1_root_add_0_root_add_10_2/U134/Z (OR2D1BWP16P90LVT)
+                                                      0.016302   0.365913 f
+  add_1_root_add_0_root_add_10_2/U116/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.382213 f
+  add_1_root_add_0_root_add_10_2/U113/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.398513 f
+  add_1_root_add_0_root_add_10_2/U114/Z (OR2D1BWP16P90LVT)
+                                                      0.016300   0.414813 f
+  add_1_root_add_0_root_add_10_2/U115/Z (OR2D1BWP16P90LVT)
+                                                      0.016649   0.431462 f
+  add_1_root_add_0_root_add_10_2/U136/Z (OR2D1BWP16P90LVT)
+                                                      0.016584   0.448046 f
+  add_1_root_add_0_root_add_10_2/U142/ZN (XNR2D1BWP16P90LVT)
+                                                      0.017362   0.465408 f
+  add_1_root_add_0_root_add_10_2/SUM[29] (adder_behavior_reg_DW01_add_4)
+                                                      0.000000   0.465408 f
+  add_0_root_add_0_root_add_10_2/B[29] (adder_behavior_reg_DW01_add_5)
+                                                      0.000000   0.465408 f
+  add_0_root_add_0_root_add_10_2/U217/ZN (NR2D1BWP16P90LVT)
+                                                      0.011099   0.476507 r
+  add_0_root_add_0_root_add_10_2/U218/ZN (OAI21D1BWP16P90LVT)
+                                                      0.015368   0.491875 f
+  add_0_root_add_0_root_add_10_2/U222/ZN (ND2D1BWP16P90LVT)
+                                                      0.007913   0.499788 r
+  add_0_root_add_0_root_add_10_2/U223/ZN (ND3D1BWP16P90LVT)
+                                                      0.013984   0.513771 f
+  add_0_root_add_0_root_add_10_2/U215/CO (FA1D1BWP16P90LVT)
+                                                      0.027804   0.541576 f
+  add_0_root_add_0_root_add_10_2/U298/Z (XOR2D1BWP16P90LVT)
+                                                      0.017544   0.559120 r
+  add_0_root_add_0_root_add_10_2/SUM[32] (adder_behavior_reg_DW01_add_5)
+                                                      0.000000   0.559120 r
+  co_reg/D (DFQD2BWP16P90LVT)                         0.000000   0.559120 r
+  data arrival time                                              0.559120
+
+  clock clk (rise edge)                               0.573537   0.573537
+  clock network delay (ideal)                         0.000000   0.573537
+  co_reg/CP (DFQD2BWP16P90LVT)                        0.000000   0.573537 r
+  library setup time                                  -0.013842  0.559695
+  data required time                                             0.559695
+  --------------------------------------------------------------------------
+  data required time                                             0.559695
+  data arrival time                                              -0.559120
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.000575
+
+
+1

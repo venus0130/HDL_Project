@@ -1,0 +1,65 @@
+ 
+****************************************
+Report : clock_gating
+        -gating_elements
+Design : hw2_clock_gating
+Version: T-2022.03
+Date   : Wed Oct 29 18:33:28 2025
+****************************************
+
+Information: Identification of clock-gating cells has not been performed. Pre-existing clock-gating cells will not be reported. (PWR-947)
+--------------------------------------------------------------------------------
+                             Clock Gating Cell Report
+--------------------------------------------------------------------------------
+
+ Clock Gating Bank : u_s1/clk_gate_C73
+-------------------
+
+     STYLE = latch, MIN = 3, MAX = unlimited, OBS_DEPTH = 5 
+
+     INPUTS :
+         u_s1/clk_gate_C73/CLK = clk 
+         u_s1/clk_gate_C73/EN = N25 
+         u_s1/clk_gate_C73/TE = n1 
+
+     OUTPUTS :
+         u_s1/clk_gate_C73/ENCLK = gclk 
+--------------------------------------------------------------------------------
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------
+          |    Number of Clock gating elements    |        1         |
+          |                                       |                  |
+          |    Number of Gated registers          |    16 (48.48%)   |
+          |                                       |                  |
+          |    Number of Ungated registers        |    17 (51.52%)   |
+          |                                       |                  |
+          |    Total number of registers          |       33         |
+          ------------------------------------------------------------
+
+
+
+                             Clock Gating Report by Origin
+          +-------------------------------------------------+------------------+
+          |                                                 |    Actual (%)    |
+          |                                                 |    Count         |
+          +-------------------------------------------------+------------------+
+          |  Number of tool-inserted clock gating elements  |     1 (100.00%)  |
+          |                                                 |                  |
+          |  Number of pre-existing clock gating elements   |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of gated registers                      |    16 (48.48%)   |
+          |                                                 |                  |
+          |  Number of tool-inserted gated registers        |    16 (48.48%)   |
+          |                                                 |                  |
+          |  Number of pre-existing gated registers         |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of ungated registers                    |    17 (51.52%)   |
+          |                                                 |                  |
+          |  Number of registers                            |       33         |
+          +-------------------------------------------------+------------------+
+
+
+
+1

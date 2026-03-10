@@ -1,0 +1,51 @@
+****************************************
+Report : Averaged Power
+	-hierarchy
+Design : thumb
+Version: V-2023.12
+Date   : Mon Nov 10 18:18:10 2025
+****************************************
+
+
+
+                                      Int      Switch   Leak     Total
+Hierarchy                             Power    Power    Power    Power    %
+----------------------------------------------------------------------------------
+thumb                                 2.20e-05 6.43e-06 2.83e-06 3.13e-05 100.0
+  u_wb (WB_stage)                     5.94e-06 2.90e-07 3.08e-07 6.53e-06  20.9
+  u_ex (EX_stage)                     9.20e-06 3.24e-06 2.15e-06 1.46e-05  46.7
+    sub_1_root_sub_0_root_sub_940_2 (EX_stage_DW01_sub_9)
+                                         0.000 5.60e-09 2.38e-08 2.94e-08   0.1
+    sub_0_root_sub_0_root_sub_940_2 (EX_stage_DW01_sub_8)
+                                      1.44e-08 9.41e-09 2.08e-08 4.46e-08   0.1
+    add_0_root_add_871_2 (EX_stage_DW01_add_4)
+                                      2.75e-07 9.56e-08 1.66e-08 3.87e-07   1.2
+    add_825 (EX_stage_DW01_add_6)     3.86e-08 2.09e-08 2.40e-08 8.35e-08   0.3
+    add_826 (EX_stage_DW01_add_5)     3.94e-08 2.34e-08 2.24e-08 8.53e-08   0.3
+    add_889 (EX_stage_DW01_add_2)     4.20e-08 1.34e-08 1.28e-08 6.82e-08   0.2
+    sub_897 (EX_stage_DW01_sub_5)     7.78e-09 1.34e-08 2.18e-08 4.30e-08   0.1
+    add_892 (EX_stage_DW01_add_1)     2.69e-08 2.82e-08 1.99e-08 7.49e-08   0.2
+    add_1_root_add_824_2 (EX_stage_DW01_add_7)
+                                      9.68e-09 2.25e-09 1.72e-08 2.92e-08   0.1
+    r914 (EX_stage_DW01_add_14)       4.17e-09 1.31e-08 1.79e-08 3.52e-08   0.1
+    r915 (EX_stage_DW01_add_13)       6.61e-08 3.11e-08 1.89e-08 1.16e-07   0.4
+    r916 (EX_stage_DW01_add_12)       1.38e-08 2.29e-08 1.93e-08 5.60e-08   0.2
+    r980 (EX_stage_DW01_add_11)       1.15e-08 2.73e-08 1.97e-08 5.85e-08   0.2
+    r986 (EX_stage_DW01_sub_7)        9.63e-08 5.34e-08 2.18e-08 1.71e-07   0.5
+    r987 (EX_stage_DW01_sub_6)        5.52e-09 1.04e-08 2.10e-08 3.69e-08   0.1
+    r988 (EX_stage_DW01_add_10)       3.54e-08 1.92e-08 2.21e-08 7.67e-08   0.2
+    r989 (EX_stage_DW01_add_9)        3.96e-08 2.87e-08 2.37e-08 9.19e-08   0.3
+    r990 (EX_stage_DW01_add_8)        4.27e-08 2.75e-08 2.30e-08 9.32e-08   0.3
+    sub_919 (EX_stage_DW01_sub_4)     1.68e-09 1.67e-09 2.62e-08 2.95e-08   0.1
+    sub_928 (EX_stage_DW01_sub_3)        0.000    0.000 2.59e-08 2.59e-08   0.1
+    add_924 (EX_stage_DW01_add_0)        0.000    0.000 1.87e-08 1.87e-08   0.1
+    sub_948 (EX_stage_DW01_sub_2)     4.86e-08 2.38e-08 2.20e-08 9.44e-08   0.3
+    sub_951 (EX_stage_DW01_sub_1)     1.26e-07 5.50e-08 2.43e-08 2.05e-07   0.7
+    sub_954 (EX_stage_DW01_sub_0)     2.08e-08 8.06e-09 2.21e-08 5.10e-08   0.2
+    mult_917 (EX_stage_DW_mult_uns_0) 6.64e-07 5.60e-07 1.59e-07 1.38e-06   4.4
+    add_880_2 (EX_stage_DW01_add_3)   9.67e-08 4.89e-08 1.76e-08 1.63e-07   0.5
+  u_id (ID_stage)                     4.80e-06 2.67e-06 2.82e-07 7.75e-06  24.8
+  u_if (IF_stage)                     2.06e-06 2.25e-07 8.25e-08 2.37e-06   7.6
+    r363 (IF_stage_DW01_add_0_DW01_add_15)
+                                      1.02e-08 4.80e-09 1.92e-08 3.42e-08   0.1
+1

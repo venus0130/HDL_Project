@@ -1,0 +1,65 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : hw2_clock_gating
+Version: T-2022.03
+Date   : Wed Oct 29 18:25:23 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: u_s1/sum_q_reg_7_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_s2/d_reg_11_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hw2_clock_gating   ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                 0.0000     0.0000
+  clock network delay (ideal)                           0.0000     0.0000
+  u_s1/sum_q_reg_7_/CP (DFCNQD2BWP16P90LVT)             0.0000     0.0000 r
+  u_s1/sum_q_reg_7_/Q (DFCNQD2BWP16P90LVT)              0.0403     0.0403 f
+  u_s1/sum_q[7] (stage1_addsub_cg) <-                   0.0000     0.0403 f
+  u_s2/sum_q[7] (stage2_mul_out)                        0.0000     0.0403 f
+  u_s2/mult_38/a[7] (stage2_mul_out_DW_mult_uns_2)      0.0000     0.0403 f
+  u_s2/mult_38/U259/ZN (INVD2BWP16P90LVT)               0.0094     0.0497 r
+  u_s2/mult_38/U428/ZN (NR2D1BWP16P90LVT)               0.0103     0.0600 f
+  u_s2/mult_38/U473/CO (FA1D2BWP16P90LVT)               0.0229     0.0829 f
+  u_s2/mult_38/U472/CO (FA1D2BWP16P90LVT)               0.0223     0.1052 f
+  u_s2/mult_38/U471/S (FA1D1BWP16P90LVT)                0.0402     0.1454 r
+  u_s2/mult_38/U132/S (FA1D1BWP16P90LVT)                0.0379     0.1833 f
+  u_s2/mult_38/U435/ZN (NR2D2BWP16P90LVT)               0.0124     0.1957 r
+  u_s2/mult_38/U480/ZN (OAI21D2BWP16P90LVT)             0.0105     0.2063 f
+  u_s2/mult_38/U315/ZN (AOI21D1BWP16P90LVT)             0.0157     0.2220 r
+  u_s2/mult_38/U465/ZN (OAI21D1BWP16P90LVT)             0.0136     0.2356 f
+  u_s2/mult_38/U478/ZN (XNR2D1BWP16P90LVT)              0.0177     0.2534 r
+  u_s2/mult_38/product[11] (stage2_mul_out_DW_mult_uns_2)
+                                                        0.0000     0.2534 r
+  u_s2/U19/Z (AN2D1BWP16P90LVT)                         0.0122     0.2655 r
+  u_s2/d_reg_11_/D (DFCNQD2BWP16P90LVT)                 0.0000     0.2655 r
+  data arrival time                                                0.2655
+
+  clock clk (rise edge)                                 0.2800     0.2800
+  clock network delay (ideal)                           0.0000     0.2800
+  u_s2/d_reg_11_/CP (DFCNQD2BWP16P90LVT)                0.0000     0.2800 r
+  library setup time                                   -0.0143     0.2657
+  data required time                                               0.2657
+  --------------------------------------------------------------------------
+  data required time                                               0.2657
+  data arrival time                                               -0.2655
+  --------------------------------------------------------------------------
+  slack (MET)                                                      0.0002
+
+
+1

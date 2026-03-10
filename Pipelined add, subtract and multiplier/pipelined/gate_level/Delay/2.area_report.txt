@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : area
+Design : hw2_pipe
+Version: T-2022.03
+Date   : Tue Oct 21 19:39:11 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                          177
+Number of nets:                           427
+Number of cells:                          210
+Number of combinational cells:            174
+Number of sequential cells:                32
+Number of macros/black boxes:               0
+Number of buf/inv:                         27
+Number of references:                       3
+
+Combinational area:                 90.201602
+Buf/Inv area:                        4.613760
+Noncombinational area:              36.495361
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   126.696963
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------------------
+hw2_pipe                           126.6970    100.0    1.6589     0.0000  0.0000  hw2_pipe
+u_s1                                31.2077     24.6    0.5702    18.2477  0.0000  stage1_addsub
+u_s1/r368                           12.3898      9.8   12.3898     0.0000  0.0000  stage1_addsub_DW01_addsub_0
+u_s2                                93.8304     74.1    0.1555    18.2477  0.0000  stage2_mul
+u_s2/mult_82                        75.4272     59.5   75.4272     0.0000  0.0000  stage2_mul_DW_mult_uns_0
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------------------
+Total                                                  90.2016    36.4954  0.0000
+
+1

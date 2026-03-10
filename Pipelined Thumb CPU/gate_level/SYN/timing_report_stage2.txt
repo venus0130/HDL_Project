@@ -1,0 +1,66 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : thumb
+Version: T-2022.03
+Date   : Tue Nov 11 16:44:30 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: u_if/IF_IR_reg_9_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_id/ID_Rm_Rs_reg_31_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  thumb              ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                  0.000      0.000
+  clock network delay (ideal)                            0.200      0.200
+  u_if/IF_IR_reg_9_/CP (DFCNQD2BWP16P90LVT)              0.000      0.200 r
+  u_if/IF_IR_reg_9_/Q (DFCNQD2BWP16P90LVT)               0.064      0.264 r
+  u_if/IF_IR[9] (IF_stage)                               0.000      0.264 r
+  u_id/IF_IR[9] (ID_stage)                               0.000      0.264 r
+  u_id/U642/ZN (CKND1BWP16P90LVT)                        0.030      0.294 f
+  u_id/U641/ZN (ND2D1BWP16P90LVT)                        0.017      0.311 r
+  u_id/U375/ZN (CKND1BWP16P90LVT)                        0.013      0.325 f
+  u_id/U154/ZN (ND2D1BWP16P90LVT)                        0.011      0.336 r
+  u_id/U58/ZN (ND2D1BWP16P90LVT)                         0.011      0.346 f
+  u_id/U7/ZN (CKND1BWP16P90LVT)                          0.008      0.355 r
+  u_id/U367/ZN (IND4D1BWP16P90LVT)                       0.141      0.496 f
+  u_id/U142/ZN (NR2D1BWP16P90LVT)                        0.044      0.540 r
+  u_id/U56/Z (BUFFD1BWP16P90LVT)                         0.036      0.576 r
+  u_id/U362/ZN (AOAI211D1BWP16P90LVT)                    0.018      0.594 f
+  u_id/U361/ZN (CKND1BWP16P90LVT)                        0.064      0.658 r
+  u_id/U357/ZN (OAI22D1BWP16P90LVT)                      0.030      0.688 f
+  u_id/U146/Z (BUFFD1BWP16P90LVT)                        0.030      0.718 f
+  u_id/U621/ZN (AOI22D1BWP16P90LVT)                      0.017      0.734 r
+  u_id/U153/ZN (IOA21D1BWP16P90LVT)                      0.009      0.744 f
+  u_id/ID_Rm_Rs_reg_31_/D (DFCNQD2BWP16P90LVT)           0.000      0.744 f
+  data arrival time                                                 0.744
+
+  clock clk (rise edge)                                  2.500      2.500
+  clock network delay (ideal)                            0.200      2.700
+  clock uncertainty                                     -0.020      2.680
+  u_id/ID_Rm_Rs_reg_31_/CP (DFCNQD2BWP16P90LVT)          0.000      2.680 r
+  library setup time                                     0.020      2.700
+  data required time                                                2.700
+  --------------------------------------------------------------------------
+  data required time                                                2.700
+  data arrival time                                                -0.744
+  --------------------------------------------------------------------------
+  slack (MET)                                                       1.957
+
+
+1

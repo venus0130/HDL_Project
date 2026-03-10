@@ -1,0 +1,45 @@
+ 
+****************************************
+Report : area
+Design : adder_dataflow
+Version: V-2023.12
+Date   : Thu Oct  9 17:24:35 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                          296
+Number of nets:                           393
+Number of cells:                           71
+Number of combinational cells:             69
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          0
+Number of references:                       3
+
+Combinational area:                 68.065922
+Buf/Inv area:                        0.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                    68.065922
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------------
+adder_dataflow                      68.0659    100.0    0.2592     0.0000  0.0000  adder_dataflow
+add_0_root_add_0_root_add_9_2       33.9034     49.8   33.9034     0.0000  0.0000  adder_dataflow_DW01_add_0
+add_1_root_add_0_root_add_9_2       33.9034     49.8   33.9034     0.0000  0.0000  adder_dataflow_DW01_add_1
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------------
+Total                                                  68.0659     0.0000  0.0000
+
+1

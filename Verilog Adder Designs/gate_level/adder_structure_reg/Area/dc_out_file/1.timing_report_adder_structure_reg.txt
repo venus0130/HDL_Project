@@ -1,0 +1,186 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : adder_structure_reg
+Version: V-2023.12
+Date   : Thu Oct  9 19:01:40 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: b[0] (input port clocked by clk)
+  Endpoint: reg_co/q_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  adder_structure_reg
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                               0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  input external delay                                0.000000   0.000000 r
+  b[0] (in)                                           0.000000   0.000000 r
+  u_adder/b[0] (adder_structure)                      0.000000   0.000000 r
+  u_adder/FA_CHAIN_0__fa_inst/b (FA_0)                0.000000   0.000000 r
+  u_adder/FA_CHAIN_0__fa_inst/U3/Z (XOR2D1BWP16P90LVT)
+                                                      0.021516   0.021516 f
+  u_adder/FA_CHAIN_0__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.021656   0.043173 f
+  u_adder/FA_CHAIN_0__fa_inst/c_out (FA_0)            0.000000   0.043173 f
+  u_adder/FA_CHAIN_1__fa_inst/c_in (FA_31)            0.000000   0.043173 f
+  u_adder/FA_CHAIN_1__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023001   0.066173 f
+  u_adder/FA_CHAIN_1__fa_inst/c_out (FA_31)           0.000000   0.066173 f
+  u_adder/FA_CHAIN_2__fa_inst/c_in (FA_30)            0.000000   0.066173 f
+  u_adder/FA_CHAIN_2__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.089189 f
+  u_adder/FA_CHAIN_2__fa_inst/c_out (FA_30)           0.000000   0.089189 f
+  u_adder/FA_CHAIN_3__fa_inst/c_in (FA_29)            0.000000   0.089189 f
+  u_adder/FA_CHAIN_3__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.112204 f
+  u_adder/FA_CHAIN_3__fa_inst/c_out (FA_29)           0.000000   0.112204 f
+  u_adder/FA_CHAIN_4__fa_inst/c_in (FA_28)            0.000000   0.112204 f
+  u_adder/FA_CHAIN_4__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.135219 f
+  u_adder/FA_CHAIN_4__fa_inst/c_out (FA_28)           0.000000   0.135219 f
+  u_adder/FA_CHAIN_5__fa_inst/c_in (FA_27)            0.000000   0.135219 f
+  u_adder/FA_CHAIN_5__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.158235 f
+  u_adder/FA_CHAIN_5__fa_inst/c_out (FA_27)           0.000000   0.158235 f
+  u_adder/FA_CHAIN_6__fa_inst/c_in (FA_26)            0.000000   0.158235 f
+  u_adder/FA_CHAIN_6__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.181250 f
+  u_adder/FA_CHAIN_6__fa_inst/c_out (FA_26)           0.000000   0.181250 f
+  u_adder/FA_CHAIN_7__fa_inst/c_in (FA_25)            0.000000   0.181250 f
+  u_adder/FA_CHAIN_7__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.204265 f
+  u_adder/FA_CHAIN_7__fa_inst/c_out (FA_25)           0.000000   0.204265 f
+  u_adder/FA_CHAIN_8__fa_inst/c_in (FA_24)            0.000000   0.204265 f
+  u_adder/FA_CHAIN_8__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.227281 f
+  u_adder/FA_CHAIN_8__fa_inst/c_out (FA_24)           0.000000   0.227281 f
+  u_adder/FA_CHAIN_9__fa_inst/c_in (FA_23)            0.000000   0.227281 f
+  u_adder/FA_CHAIN_9__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.250296 f
+  u_adder/FA_CHAIN_9__fa_inst/c_out (FA_23)           0.000000   0.250296 f
+  u_adder/FA_CHAIN_10__fa_inst/c_in (FA_22)           0.000000   0.250296 f
+  u_adder/FA_CHAIN_10__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.273311 f
+  u_adder/FA_CHAIN_10__fa_inst/c_out (FA_22)          0.000000   0.273311 f
+  u_adder/FA_CHAIN_11__fa_inst/c_in (FA_21)           0.000000   0.273311 f
+  u_adder/FA_CHAIN_11__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023407   0.296718 f
+  u_adder/FA_CHAIN_11__fa_inst/c_out (FA_21)          0.000000   0.296718 f
+  u_adder/FA_CHAIN_12__fa_inst/c_in (FA_20)           0.000000   0.296718 f
+  u_adder/FA_CHAIN_12__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.023310   0.320028 f
+  u_adder/FA_CHAIN_12__fa_inst/c_out (FA_20)          0.000000   0.320028 f
+  u_adder/FA_CHAIN_13__fa_inst/c_in (FA_19)           0.000000   0.320028 f
+  u_adder/FA_CHAIN_13__fa_inst/U2/ZN (ND2D1BWP16P90LVT)
+                                                      0.007656   0.327684 r
+  u_adder/FA_CHAIN_13__fa_inst/U3/ZN (ND2D1BWP16P90LVT)
+                                                      0.012444   0.340128 f
+  u_adder/FA_CHAIN_13__fa_inst/c_out (FA_19)          0.000000   0.340128 f
+  u_adder/FA_CHAIN_14__fa_inst/c_in (FA_18)           0.000000   0.340128 f
+  u_adder/FA_CHAIN_14__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.024183   0.364311 f
+  u_adder/FA_CHAIN_14__fa_inst/c_out (FA_18)          0.000000   0.364311 f
+  u_adder/FA_CHAIN_15__fa_inst/c_in (FA_17)           0.000000   0.364311 f
+  u_adder/FA_CHAIN_15__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023518   0.387829 f
+  u_adder/FA_CHAIN_15__fa_inst/c_out (FA_17)          0.000000   0.387829 f
+  u_adder/FA_CHAIN_16__fa_inst/c_in (FA_16)           0.000000   0.387829 f
+  u_adder/FA_CHAIN_16__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.023634   0.411463 f
+  u_adder/FA_CHAIN_16__fa_inst/c_out (FA_16)          0.000000   0.411463 f
+  u_adder/FA_CHAIN_17__fa_inst/c_in (FA_15)           0.000000   0.411463 f
+  u_adder/FA_CHAIN_17__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.023155   0.434618 f
+  u_adder/FA_CHAIN_17__fa_inst/c_out (FA_15)          0.000000   0.434618 f
+  u_adder/FA_CHAIN_18__fa_inst/c_in (FA_14)           0.000000   0.434618 f
+  u_adder/FA_CHAIN_18__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023408   0.458026 f
+  u_adder/FA_CHAIN_18__fa_inst/c_out (FA_14)          0.000000   0.458026 f
+  u_adder/FA_CHAIN_19__fa_inst/c_in (FA_13)           0.000000   0.458026 f
+  u_adder/FA_CHAIN_19__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.023310   0.481336 f
+  u_adder/FA_CHAIN_19__fa_inst/c_out (FA_13)          0.000000   0.481336 f
+  u_adder/FA_CHAIN_20__fa_inst/c_in (FA_12)           0.000000   0.481336 f
+  u_adder/FA_CHAIN_20__fa_inst/U2/ZN (ND2D1BWP16P90LVT)
+                                                      0.007656   0.488992 r
+  u_adder/FA_CHAIN_20__fa_inst/U3/ZN (ND2D1BWP16P90LVT)
+                                                      0.012444   0.501436 f
+  u_adder/FA_CHAIN_20__fa_inst/c_out (FA_12)          0.000000   0.501436 f
+  u_adder/FA_CHAIN_21__fa_inst/c_in (FA_11)           0.000000   0.501436 f
+  u_adder/FA_CHAIN_21__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.024183   0.525619 f
+  u_adder/FA_CHAIN_21__fa_inst/c_out (FA_11)          0.000000   0.525619 f
+  u_adder/FA_CHAIN_22__fa_inst/c_in (FA_10)           0.000000   0.525619 f
+  u_adder/FA_CHAIN_22__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023518   0.549137 f
+  u_adder/FA_CHAIN_22__fa_inst/c_out (FA_10)          0.000000   0.549137 f
+  u_adder/FA_CHAIN_23__fa_inst/c_in (FA_9)            0.000000   0.549137 f
+  u_adder/FA_CHAIN_23__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.023634   0.572771 f
+  u_adder/FA_CHAIN_23__fa_inst/c_out (FA_9)           0.000000   0.572771 f
+  u_adder/FA_CHAIN_24__fa_inst/c_in (FA_8)            0.000000   0.572771 f
+  u_adder/FA_CHAIN_24__fa_inst/U1/Z (AO22D1BWP16P90LVT)
+                                                      0.023155   0.595926 f
+  u_adder/FA_CHAIN_24__fa_inst/c_out (FA_8)           0.000000   0.595926 f
+  u_adder/FA_CHAIN_25__fa_inst/c_in (FA_7)            0.000000   0.595926 f
+  u_adder/FA_CHAIN_25__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023016   0.618942 f
+  u_adder/FA_CHAIN_25__fa_inst/c_out (FA_7)           0.000000   0.618942 f
+  u_adder/FA_CHAIN_26__fa_inst/c_in (FA_6)            0.000000   0.618942 f
+  u_adder/FA_CHAIN_26__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.641958 f
+  u_adder/FA_CHAIN_26__fa_inst/c_out (FA_6)           0.000000   0.641958 f
+  u_adder/FA_CHAIN_27__fa_inst/c_in (FA_5)            0.000000   0.641958 f
+  u_adder/FA_CHAIN_27__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.664973 f
+  u_adder/FA_CHAIN_27__fa_inst/c_out (FA_5)           0.000000   0.664973 f
+  u_adder/FA_CHAIN_28__fa_inst/c_in (FA_4)            0.000000   0.664973 f
+  u_adder/FA_CHAIN_28__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.687988 f
+  u_adder/FA_CHAIN_28__fa_inst/c_out (FA_4)           0.000000   0.687988 f
+  u_adder/FA_CHAIN_29__fa_inst/c_in (FA_3)            0.000000   0.687988 f
+  u_adder/FA_CHAIN_29__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.711003 f
+  u_adder/FA_CHAIN_29__fa_inst/c_out (FA_3)           0.000000   0.711003 f
+  u_adder/FA_CHAIN_30__fa_inst/c_in (FA_2)            0.000000   0.711003 f
+  u_adder/FA_CHAIN_30__fa_inst/U2/Z (AO22D1BWP16P90LVT)
+                                                      0.023015   0.734019 f
+  u_adder/FA_CHAIN_30__fa_inst/c_out (FA_2)           0.000000   0.734019 f
+  u_adder/FA_CHAIN_31__fa_inst/c_in (FA_1)            0.000000   0.734019 f
+  u_adder/FA_CHAIN_31__fa_inst/U3/Z (AO22D1BWP16P90LVT)
+                                                      0.018884   0.752903 f
+  u_adder/FA_CHAIN_31__fa_inst/c_out (FA_1)           0.000000   0.752903 f
+  u_adder/U1/Z (XOR3D1BWP16P90LVT)                    0.039813   0.792716 r
+  u_adder/co (adder_structure)                        0.000000   0.792716 r
+  reg_co/d (D_FF_1)                                   0.000000   0.792716 r
+  reg_co/q_reg/D (DFQD2BWP16P90LVT)                   0.000000   0.792716 r
+  data arrival time                                              0.792716
+
+  clock clk (rise edge)                               0.811080   0.811080
+  clock network delay (ideal)                         0.000000   0.811080
+  reg_co/q_reg/CP (DFQD2BWP16P90LVT)                  0.000000   0.811080 r
+  library setup time                                  -0.014009  0.797071
+  data required time                                             0.797071
+  --------------------------------------------------------------------------
+  data required time                                             0.797071
+  data arrival time                                              -0.792716
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.004355
+
+
+1

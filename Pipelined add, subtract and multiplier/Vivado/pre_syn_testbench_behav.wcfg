@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="pre_syn_testbench_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="pre_syn_testbench" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="2044995833fs"></ZoomStartTime>
+      <ZoomEndTime time="2045000834fs"></ZoomEndTime>
+      <Cursor1Time time="2045000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="175"></NameColumnWidth>
+      <ValueColumnWidth column_width="144"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="17" />
+   <wvobject fp_name="/pre_syn_testbench/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/reset" type="logic">
+      <obj_property name="ElementShortName">reset</obj_property>
+      <obj_property name="ObjectShortName">reset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/a" type="array">
+      <obj_property name="ElementShortName">a[7:0]</obj_property>
+      <obj_property name="ObjectShortName">a[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/b" type="array">
+      <obj_property name="ElementShortName">b[7:0]</obj_property>
+      <obj_property name="ObjectShortName">b[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/c" type="array">
+      <obj_property name="ElementShortName">c[7:0]</obj_property>
+      <obj_property name="ObjectShortName">c[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/s" type="logic">
+      <obj_property name="ElementShortName">s</obj_property>
+      <obj_property name="ObjectShortName">s</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/d" type="array">
+      <obj_property name="ElementShortName">d[15:0]</obj_property>
+      <obj_property name="ObjectShortName">d[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/a_n" type="array">
+      <obj_property name="ElementShortName">a_n[7:0]</obj_property>
+      <obj_property name="ObjectShortName">a_n[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/b_n" type="array">
+      <obj_property name="ElementShortName">b_n[7:0]</obj_property>
+      <obj_property name="ObjectShortName">b_n[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/c_n" type="array">
+      <obj_property name="ElementShortName">c_n[7:0]</obj_property>
+      <obj_property name="ObjectShortName">c_n[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/s_n" type="logic">
+      <obj_property name="ElementShortName">s_n</obj_property>
+      <obj_property name="ObjectShortName">s_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/sum8" type="array">
+      <obj_property name="ElementShortName">sum8[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sum8[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/answer_n" type="array">
+      <obj_property name="ElementShortName">answer_n[15:0]</obj_property>
+      <obj_property name="ObjectShortName">answer_n[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/cyc" type="array">
+      <obj_property name="ElementShortName">cyc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cyc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/pre_syn_testbench/answer_mem" type="array">
+      <obj_property name="ElementShortName">answer_mem[0:201][15:0]</obj_property>
+      <obj_property name="ObjectShortName">answer_mem[0:201][15:0]</obj_property>
+   </wvobject>
+</wave_config>

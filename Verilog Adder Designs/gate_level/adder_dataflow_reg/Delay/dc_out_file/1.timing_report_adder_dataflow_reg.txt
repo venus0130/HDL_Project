@@ -1,0 +1,82 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : adder_dataflow_reg
+Version: V-2023.12
+Date   : Wed Oct  8 19:01:40 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: b[17] (input port clocked by clk)
+  Endpoint: s_reg_29_ (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  adder_dataflow_reg ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                               0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  input external delay                                0.000000   0.000000 f
+  b[17] (in)                                          0.000000   0.000000 f
+  add_1_root_add_0_root_add_10_2/B[17] (adder_dataflow_reg_DW01_add_4)
+                                                      0.000000   0.000000 f
+  add_1_root_add_0_root_add_10_2/U366/ZN (NR2D1BWP16P90LVT)
+                                                      0.008299   0.008299 r
+  add_1_root_add_0_root_add_10_2/U314/ZN (ND2D2BWP16P90LVT)
+                                                      0.010036   0.018335 f
+  add_1_root_add_0_root_add_10_2/U263/ZN (NR2D2BWP16P90LVT)
+                                                      0.012288   0.030623 r
+  add_1_root_add_0_root_add_10_2/U337/ZN (CKND2BWP16P90LVT)
+                                                      0.010343   0.040966 f
+  add_1_root_add_0_root_add_10_2/U382/ZN (NR2D1BWP16P90LVT)
+                                                      0.008218   0.049184 r
+  add_1_root_add_0_root_add_10_2/U277/ZN (ND2D1BWP16P90LVT)
+                                                      0.009926   0.059110 f
+  add_1_root_add_0_root_add_10_2/U260/ZN (XNR2D1BWP16P90LVT)
+                                                      0.019312   0.078422 f
+  add_1_root_add_0_root_add_10_2/SUM[27] (adder_dataflow_reg_DW01_add_4)
+                                                      0.000000   0.078422 f
+  add_0_root_add_0_root_add_10_2/B[27] (adder_dataflow_reg_DW01_add_7)
+                                                      0.000000   0.078422 f
+  add_0_root_add_0_root_add_10_2/U403/ZN (CKNR2D1BWP16P90LVT)
+                                                      0.013330   0.091752 r
+  add_0_root_add_0_root_add_10_2/U425/ZN (OAI21D1BWP16P90LVT)
+                                                      0.011648   0.103400 f
+  add_0_root_add_0_root_add_10_2/U484/ZN (AOI21D2BWP16P90LVT)
+                                                      0.012964   0.116363 r
+  add_0_root_add_0_root_add_10_2/U472/ZN (INVD1BWP16P90)
+                                                      0.010444   0.126808 f
+  add_0_root_add_0_root_add_10_2/U551/ZN (AOI21D1BWP16P90LVT)
+                                                      0.009104   0.135912 r
+  add_0_root_add_0_root_add_10_2/U475/ZN (OAI21D1BWP16P90LVT)
+                                                      0.012163   0.148075 f
+  add_0_root_add_0_root_add_10_2/U607/ZN (XNR2D1BWP16P90LVT)
+                                                      0.017636   0.165710 r
+  add_0_root_add_0_root_add_10_2/SUM[29] (adder_dataflow_reg_DW01_add_7)
+                                                      0.000000   0.165710 r
+  s_reg_29_/D (DFQD2BWP16P90LVT)                      0.000000   0.165710 r
+  data arrival time                                              0.165710
+
+  clock clk (rise edge)                               0.179582   0.179582
+  clock network delay (ideal)                         0.000000   0.179582
+  s_reg_29_/CP (DFQD2BWP16P90LVT)                     0.000000   0.179582 r
+  library setup time                                  -0.013837  0.165745
+  data required time                                             0.165745
+  --------------------------------------------------------------------------
+  data required time                                             0.165745
+  data arrival time                                              -0.165710
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.000035
+
+
+1

@@ -1,0 +1,62 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : multiply_add
+Version: T-2022.03
+Date   : Thu Oct 16 16:11:26 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: b[2] (input port clocked by clk)
+  Endpoint: d[15] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  multiply_add       ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  input external delay                                0.000000   0.000000 r
+  b[2] (in)                                           0.000000   0.000000 r
+  mult_2_2/a[2] (multiply_add_DW_mult_uns_0)          0.000000   0.000000 r
+  mult_2_2/U141/ZN (CKND1BWP16P90LVT)                 0.013074   0.013074 f
+  mult_2_2/U175/ZN (NR2D1BWP16P90)                    0.024100   0.037174 r
+  mult_2_2/U53/S (FA1D1BWP16P90LVT)                   0.040532   0.077706 f
+  mult_2_2/U52/S (FA1D1BWP16P90LVT)                   0.042237   0.119942 r
+  mult_2_2/U12/S (FA1D1BWP16P90LVT)                   0.039314   0.159257 f
+  mult_2_2/product[4] (multiply_add_DW_mult_uns_0)    0.000000   0.159257 f
+  add_2/B[4] (multiply_add_DW01_add_0)                0.000000   0.159257 f
+  add_2/U1_4/CO (FA1D1BWP16P90LVT)                    0.028640   0.187896 f
+  add_2/U1_5/CO (FA1D1BWP16P90LVT)                    0.027625   0.215521 f
+  add_2/U1_6/CO (FA1D1BWP16P90LVT)                    0.027625   0.243146 f
+  add_2/U1_7/CO (FA1D1BWP16P90LVT)                    0.027625   0.270771 f
+  add_2/U1_8/CO (FA1D1BWP16P90LVT)                    0.027625   0.298396 f
+  add_2/U1_9/CO (FA1D1BWP16P90LVT)                    0.027625   0.326021 f
+  add_2/U1_10/CO (FA1D1BWP16P90LVT)                   0.027625   0.353646 f
+  add_2/U1_11/CO (FA1D1BWP16P90LVT)                   0.027625   0.381271 f
+  add_2/U1_12/CO (FA1D1BWP16P90LVT)                   0.027625   0.408896 f
+  add_2/U1_13/CO (FA1D1BWP16P90LVT)                   0.027625   0.436520 f
+  add_2/U1_14/CO (FA1D1BWP16P90LVT)                   0.027625   0.464145 f
+  add_2/U1_15/S (FA1D1BWP16P90LVT)                    0.036372   0.500517 r
+  add_2/SUM[15] (multiply_add_DW01_add_0)             0.000000   0.500517 r
+  d[15] (out)                                         0.000000   0.500517 r
+  data arrival time                                              0.500517
+
+  max_delay                                           1.000000   1.000000
+  output external delay                               0.000000   1.000000
+  data required time                                             1.000000
+  --------------------------------------------------------------------------
+  data required time                                             1.000000
+  data arrival time                                              -0.500517
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.499483
+
+
+1

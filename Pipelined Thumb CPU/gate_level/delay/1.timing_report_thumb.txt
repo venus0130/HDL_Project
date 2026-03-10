@@ -1,0 +1,98 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : thumb
+Version: T-2022.03
+Date   : Mon Nov 10 04:34:54 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: segmented
+
+  Startpoint: u_id/ID_imm_offset_reg_1_
+              (rising edge-triggered flip-flop clocked by SYSCLK)
+  Endpoint: u_ex/V_Flag_reg
+            (rising edge-triggered flip-flop clocked by SYSCLK)
+  Path Group: SYSCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  WB_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  ID_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  thumb              ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  IF_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW01_add_23
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW01_add_17
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock SYSCLK (rise edge)                            0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  u_id/ID_imm_offset_reg_1_/CP (DFCNQD2BWP16P90LVT)   0.000000   0.000000 r
+  u_id/ID_imm_offset_reg_1_/Q (DFCNQD2BWP16P90LVT)    0.035853   0.035853 r
+  u_id/ID_imm_offset[1] (ID_stage)                    0.000000   0.035853 r
+  u_ex/ID_imm_offset[1] (EX_stage)                    0.000000   0.035853 r
+  u_ex/U682/Z (CKBD4BWP16P90LVT)                      0.014753   0.050606 r
+  u_ex/U1007/ZN (CKND2BWP16P90LVT)                    0.010540   0.061146 f
+  u_ex/U1453/ZN (CKND2BWP16P90LVT)                    0.010102   0.071247 r
+  u_ex/U1607/Z (BUFFD2BWP16P90LVT)                    0.018531   0.089778 r
+  u_ex/r989/B[1] (EX_stage_DW01_add_17)               0.000000   0.089778 r
+  u_ex/r989/U194/ZN (NR2D1BWP16P90)                   0.012762   0.102539 f
+  u_ex/r989/U108/ZN (OAI21D1BWP16P90LVT)              0.012817   0.115356 r
+  u_ex/r989/U175/ZN (AOI21D1BWP16P90LVT)              0.014071   0.129427 f
+  u_ex/r989/U122/ZN (OAI21D2BWP16P90LVT)              0.015480   0.144907 r
+  u_ex/r989/U126/ZN (CKND2D1BWP16P90LVT)              0.014758   0.159665 f
+  u_ex/r989/U124/ZN (CKNR2D4BWP16P90LVT)              0.011262   0.170927 r
+  u_ex/r989/U123/ZN (CKND2D4BWP16P90LVT)              0.007197   0.178124 f
+  u_ex/r989/U196/ZN (NR2D1BWP16P90LVT)                0.013820   0.191944 r
+  u_ex/r989/U177/Z (AN2D1BWP16P90LVT)                 0.016939   0.208883 r
+  u_ex/r989/U12/CO (HA1D2BWP16P90LVT)                 0.019173   0.228056 r
+  u_ex/r989/U11/CO (HA1D2BWP16P90LVT)                 0.018854   0.246910 r
+  u_ex/r989/U10/CO (HA1D2BWP16P90LVT)                 0.018890   0.265800 r
+  u_ex/r989/U9/CO (HA1D2BWP16P90LVT)                  0.018857   0.284657 r
+  u_ex/r989/U8/CO (HA1D2BWP16P90LVT)                  0.018855   0.303512 r
+  u_ex/r989/U7/CO (HA1D2BWP16P90LVT)                  0.018857   0.322370 r
+  u_ex/r989/U6/CO (HA1D2BWP16P90LVT)                  0.019739   0.342109 r
+  u_ex/r989/U128/CO (HA1D4BWP16P90LVT)                0.016787   0.358896 r
+  u_ex/r989/U127/CO (HA1D2BWP16P90LVT)                0.018499   0.377395 r
+  u_ex/r989/U129/CO (HA1D1BWP16P90LVT)                0.018455   0.395850 r
+  u_ex/r989/U130/S (HA1D1BWP16P90LVT)                 0.018742   0.414592 f
+  u_ex/r989/SUM[31] (EX_stage_DW01_add_17)            0.000000   0.414592 f
+  u_ex/U875/ZN (ND2D1BWP16P90LVT)                     0.006661   0.421253 r
+  u_ex/U1672/Z (AN3D1BWP16P90LVT)                     0.018148   0.439401 r
+  u_ex/U109/ZN (ND3D2BWP16P90LVT)                     0.010285   0.449686 f
+  u_ex/U1755/ZN (INVD1BWP16P90LVT)                    0.008065   0.457751 r
+  u_ex/U233/ZN (CKND2D2BWP16P90LVT)                   0.007269   0.465019 f
+  u_ex/U4299/ZN (AOI211D2BWP16P90LVT)                 0.014162   0.479181 r
+  u_ex/U4300/ZN (OAI21D2BWP16P90LVT)                  0.009545   0.488726 f
+  u_ex/U1687/ZN (CKND2BWP16P90LVT)                    0.007369   0.496095 r
+  u_ex/U1686/ZN (ND2D2BWP16P90LVT)                    0.008963   0.505058 f
+  u_ex/U246/ZN (ND2D4BWP16P90LVT)                     0.008368   0.513426 r
+  u_ex/U883/ZN (INVD4BWP16P90LVT)                     0.006186   0.519612 f
+  u_ex/U1706/ZN (NR2D1BWP16P90)                       0.010469   0.530081 r
+  u_ex/U4693/ZN (NR3D1BWP16P90LVT)                    0.006992   0.537073 f
+  u_ex/U4694/ZN (OAI211D1BWP16P90LVT)                 0.007388   0.544461 r
+  u_ex/V_Flag_reg/D (DFCNQD2BWP16P90LVT)              0.000000   0.544461 r
+  data arrival time                                              0.544461
+
+  clock SYSCLK (rise edge)                            0.559371   0.559371
+  clock network delay (ideal)                         0.000000   0.559371
+  u_ex/V_Flag_reg/CP (DFCNQD2BWP16P90LVT)             0.000000   0.559371 r
+  library setup time                                  -0.014875  0.544496
+  data required time                                             0.544496
+  --------------------------------------------------------------------------
+  data required time                                             0.544496
+  data arrival time                                              -0.544461
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.000035
+
+
+1

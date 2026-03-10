@@ -1,0 +1,152 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : thumb
+Version: T-2022.03
+Date   : Mon Nov 10 18:35:01 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: segmented
+
+  Startpoint: u_ex/C_Flag_reg
+              (rising edge-triggered flip-flop clocked by SYSCLK)
+  Endpoint: u_ex/V_Flag_reg
+            (rising edge-triggered flip-flop clocked by SYSCLK)
+  Path Group: SYSCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  WB_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  ID_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  thumb              ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  IF_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW01_sub_11
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW01_sub_8
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock SYSCLK (rise edge)                            0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  u_ex/C_Flag_reg/CP (DFCNQND1BWP16P90LVT)            0.000000   0.000000 r
+  u_ex/C_Flag_reg/QN (DFCNQND1BWP16P90LVT)            0.038145   0.038145 r
+  u_ex/sub_1_root_sub_0_root_sub_940_2/B[0] (EX_stage_DW01_sub_11)
+                                                      0.000000   0.038145 r
+  u_ex/sub_1_root_sub_0_root_sub_940_2/U77/ZN (INVD1BWP16P90LVT)
+                                                      0.010132   0.048277 f
+  u_ex/sub_1_root_sub_0_root_sub_940_2/U69/ZN (NR2D1BWP16P90LVT)
+                                                      0.013034   0.061311 r
+  u_ex/sub_1_root_sub_0_root_sub_940_2/U67/Z (XOR2D1BWP16P90LVT)
+                                                      0.028820   0.090130 f
+  u_ex/sub_1_root_sub_0_root_sub_940_2/DIFF[1] (EX_stage_DW01_sub_11)
+                                                      0.000000   0.090130 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/A[1] (EX_stage_DW01_sub_8)
+                                                      0.000000   0.090130 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_1/CO (FA1D1BWP16P90LVT)
+                                                      0.027946   0.118076 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_2/CO (FA1D1BWP16P90LVT)
+                                                      0.027627   0.145703 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_3/CO (FA1D1BWP16P90LVT)
+                                                      0.028724   0.174427 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U1/ZN (ND2D1BWP16P90LVT)
+                                                      0.007615   0.182041 r
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U8/ZN (ND3D1BWP16P90LVT)
+                                                      0.014156   0.196198 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_5/CO (FA1D1BWP16P90LVT)
+                                                      0.029501   0.225699 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U33/ZN (ND2D1BWP16P90LVT)
+                                                      0.012566   0.238266 r
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U30/ZN (ND3D4BWP16P90LVT)
+                                                      0.011734   0.250000 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U6/ZN (ND2D1BWP16P90LVT)
+                                                      0.006926   0.256926 r
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U10/ZN (ND3D1BWP16P90LVT)
+                                                      0.013662   0.270587 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_8/CO (FA1D1BWP16P90LVT)
+                                                      0.028706   0.299293 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_9/CO (FA1D1BWP16P90LVT)
+                                                      0.027640   0.326933 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_10/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.354558 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_11/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.382183 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_12/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.409808 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_13/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.437433 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_14/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.465057 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_15/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.492682 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_16/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.520307 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_17/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.547932 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_18/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.575557 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_19/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.603182 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_20/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.630807 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_21/CO (FA1D1BWP16P90LVT)
+                                                      0.027625   0.658432 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_22/CO (FA1D1BWP16P90LVT)
+                                                      0.028302   0.686734 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_23/CO (FA1D2BWP16P90LVT)
+                                                      0.023905   0.710639 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_24/CO (FA1D2BWP16P90LVT)
+                                                      0.023903   0.734542 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_25/CO (FA1D4BWP16P90LVT)
+                                                      0.020563   0.755104 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2/ZN (ND2D1BWP16P90LVT)
+                                                      0.010548   0.765652 r
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U16/ZN (ND3D4BWP16P90LVT)
+                                                      0.009155   0.774807 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_27/CO (FA1D2BWP16P90LVT)
+                                                      0.023910   0.798717 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_28/CO (FA1D4BWP16P90LVT)
+                                                      0.020511   0.819228 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_29/CO (FA1D4BWP16P90LVT)
+                                                      0.020054   0.839282 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U5/ZN (ND2D1BWP16P90LVT)
+                                                      0.010548   0.849829 r
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U21/ZN (ND3D4BWP16P90LVT)
+                                                      0.009154   0.858983 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U2_31/CO (FA1D2BWP16P90LVT)
+                                                      0.019702   0.878685 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/U41/ZN (XNR2D1BWP16P90LVT)
+                                                      0.019182   0.897867 f
+  u_ex/sub_0_root_sub_0_root_sub_940_2/DIFF[32] (EX_stage_DW01_sub_8)
+                                                      0.000000   0.897867 f
+  u_ex/U5243/ZN (AOI32D1BWP16P90LVT)                  0.012304   0.910172 r
+  u_ex/U5231/ZN (ND4D1BWP16P90LVT)                    0.015585   0.925757 f
+  u_ex/U5230/ZN (AOI22D1BWP16P90LVT)                  0.015353   0.941110 r
+  u_ex/U91/ZN (OAI222D2BWP16P90LVT)                   0.019956   0.961066 f
+  u_ex/U90/ZN (CKND2BWP16P90LVT)                      0.006677   0.967743 r
+  u_ex/U3589/ZN (MUX2ND2BWP16P90LVT)                  0.020214   0.987958 f
+  u_ex/U61/Z (XOR2D1BWP16P90LVT)                      0.021957   1.009914 r
+  u_ex/U89/Z (CKMUX2D1BWP16P90LVT)                    0.014454   1.024368 r
+  u_ex/V_Flag_reg/D (DFCNQD2BWP16P90LVT)              0.000000   1.024368 r
+  data arrival time                                              1.024368
+
+  clock SYSCLK (rise edge)                            1.039758   1.039758
+  clock network delay (ideal)                         0.000000   1.039758
+  u_ex/V_Flag_reg/CP (DFCNQD2BWP16P90LVT)             0.000000   1.039758 r
+  library setup time                                  -0.014358  1.025400
+  data required time                                             1.025400
+  --------------------------------------------------------------------------
+  data required time                                             1.025400
+  data arrival time                                              -1.024368
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.001032
+
+
+1

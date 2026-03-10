@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : hw2_nonpipe
+Version: T-2022.03
+Date   : Tue Oct 21 19:30:55 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: s (input port clocked by clk)
+  Endpoint: d[14] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  hw2_nonpipe        ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  input external delay                                0.000000   0.000000 f
+  s (in)                                              0.000000   0.000000 f
+  U5/ZN (CKND1BWP16P90LVT)                            0.015641   0.015641 r
+  r373/ADD_SUB (hw2_nonpipe_DW01_addsub_0)            0.000000   0.015641 r
+  r373/U8/Z (XOR2D1BWP16P90)                          0.044515   0.060156 f
+  r373/U1_0/CO (FA1D1BWP16P90LVT)                     0.029995   0.090151 f
+  r373/U1_1/CO (FA1D1BWP16P90LVT)                     0.027667   0.117818 f
+  r373/U1_2/CO (FA1D1BWP16P90LVT)                     0.027636   0.145454 f
+  r373/U1_3/CO (FA1D1BWP16P90LVT)                     0.027636   0.173089 f
+  r373/U1_4/CO (FA1D1BWP16P90LVT)                     0.027636   0.200725 f
+  r373/U1_5/CO (FA1D1BWP16P90LVT)                     0.027636   0.228360 f
+  r373/U1_6/S (FA1D1BWP16P90LVT)                      0.038634   0.266994 r
+  r373/SUM[6] (hw2_nonpipe_DW01_addsub_0)             0.000000   0.266994 r
+  mult_14/a[6] (hw2_nonpipe_DW_mult_uns_0)            0.000000   0.266994 r
+  mult_14/U140/ZN (CKND1BWP16P90LVT)                  0.016672   0.283667 f
+  mult_14/U205/ZN (NR2D1BWP16P90)                     0.023438   0.307105 r
+  mult_14/U47/S (HA1D2BWP16P90LVT)                    0.023599   0.330704 f
+  mult_14/U44/S (FA1D1BWP16P90LVT)                    0.040755   0.371459 r
+  mult_14/U43/S (FA1D1BWP16P90LVT)                    0.038505   0.409963 f
+  mult_14/U10/CO (FA1D1BWP16P90LVT)                   0.028640   0.438603 f
+  mult_14/U9/CO (FA1D1BWP16P90LVT)                    0.027625   0.466228 f
+  mult_14/U8/CO (FA1D1BWP16P90LVT)                    0.027625   0.493853 f
+  mult_14/U7/CO (FA1D1BWP16P90LVT)                    0.027625   0.521478 f
+  mult_14/U6/CO (FA1D1BWP16P90LVT)                    0.027625   0.549103 f
+  mult_14/U5/CO (FA1D1BWP16P90LVT)                    0.027625   0.576728 f
+  mult_14/U4/CO (FA1D1BWP16P90LVT)                    0.027625   0.604353 f
+  mult_14/U3/CO (FA1D1BWP16P90LVT)                    0.027625   0.631978 f
+  mult_14/U2/S (FA1D1BWP16P90LVT)                     0.036372   0.668350 r
+  mult_14/product[14] (hw2_nonpipe_DW_mult_uns_0)     0.000000   0.668350 r
+  d[14] (out)                                         0.000000   0.668350 r
+  data arrival time                                              0.668350
+
+  max_delay                                           0.668350   0.668350
+  output external delay                               0.000000   0.668350
+  data required time                                             0.668350
+  --------------------------------------------------------------------------
+  data required time                                             0.668350
+  data arrival time                                              -0.668350
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.000000
+
+
+1

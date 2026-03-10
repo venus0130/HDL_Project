@@ -1,0 +1,84 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : adder_behavior
+Version: V-2023.12
+Date   : Wed Oct  8 19:29:18 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: ci (input port clocked by clk)
+  Endpoint: s[28] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  adder_behavior     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  input external delay                                0.000000   0.000000 r
+  ci (in)                                             0.000000   0.000000 r
+  add_1_root_add_0_root_add_11_2/A[1] (adder_behavior_DW01_add_4)
+                                                      0.000000   0.000000 r
+  add_1_root_add_0_root_add_11_2/U251/ZN (CKND16BWP16P90LVT)
+                                                      0.002455   0.002455 f
+  add_1_root_add_0_root_add_11_2/U250/ZN (CKNR2D8BWP16P90LVT)
+                                                      0.004543   0.006998 r
+  add_1_root_add_0_root_add_11_2/U249/ZN (CKND2D4BWP16P90LVT)
+                                                      0.005432   0.012431 f
+  add_1_root_add_0_root_add_11_2/U254/Z (CKOR2D4BWP16P90LVT)
+                                                      0.014951   0.027382 f
+  add_1_root_add_0_root_add_11_2/U327/ZN (NR2D2BWP16P90LVT)
+                                                      0.008416   0.035798 r
+  add_1_root_add_0_root_add_11_2/U291/ZN (CKND2BWP16P90LVT)
+                                                      0.005390   0.041188 f
+  add_1_root_add_0_root_add_11_2/U289/ZN (ND2D2BWP16P90LVT)
+                                                      0.005049   0.046236 r
+  add_1_root_add_0_root_add_11_2/U290/ZN (ND2D2BWP16P90LVT)
+                                                      0.008273   0.054509 f
+  add_1_root_add_0_root_add_11_2/SUM[9] (adder_behavior_DW01_add_4)
+                                                      0.000000   0.054509 f
+  add_0_root_add_0_root_add_11_2/B[9] (adder_behavior_DW01_add_7)
+                                                      0.000000   0.054509 f
+  add_0_root_add_0_root_add_11_2/U461/Z (OR2D4BWP16P90LVT)
+                                                      0.017151   0.071661 f
+  add_0_root_add_0_root_add_11_2/U459/ZN (CKND2D4BWP16P90LVT)
+                                                      0.008441   0.080102 r
+  add_0_root_add_0_root_add_11_2/U403/ZN (OAI21D2BWP16P90LVT)
+                                                      0.008968   0.089069 f
+  add_0_root_add_0_root_add_11_2/U391/ZN (AOI21D2BWP16P90LVT)
+                                                      0.007833   0.096902 r
+  add_0_root_add_0_root_add_11_2/U382/ZN (OAI21D2BWP16P90LVT)
+                                                      0.009362   0.106264 f
+  add_0_root_add_0_root_add_11_2/U381/Z (AN2D4BWP16P90LVT)
+                                                      0.013859   0.120123 f
+  add_0_root_add_0_root_add_11_2/U389/ZN (NR2D4BWP16P90LVT)
+                                                      0.009819   0.129942 r
+  add_0_root_add_0_root_add_11_2/U603/ZN (OAI21D1BWP16P90LVT)
+                                                      0.012145   0.142087 f
+  add_0_root_add_0_root_add_11_2/U646/ZN (XNR2D1BWP16P90LVT)
+                                                      0.014883   0.156970 r
+  add_0_root_add_0_root_add_11_2/SUM[28] (adder_behavior_DW01_add_7)
+                                                      0.000000   0.156970 r
+  s[28] (out)                                         0.000000   0.156970 r
+  data arrival time                                              0.156970
+
+  max_delay                                           0.157000   0.157000
+  output external delay                               0.000000   0.157000
+  data required time                                             0.157000
+  --------------------------------------------------------------------------
+  data required time                                             0.157000
+  data arrival time                                              -0.156970
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.000030
+
+
+1

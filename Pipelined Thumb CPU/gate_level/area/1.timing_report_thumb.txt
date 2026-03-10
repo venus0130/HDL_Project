@@ -1,0 +1,108 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : thumb
+Version: T-2022.03
+Date   : Mon Nov 10 18:43:46 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: segmented
+
+  Startpoint: u_id/ID_Rm_Rs_reg_0_
+              (rising edge-triggered flip-flop clocked by SYSCLK)
+  Endpoint: u_ex/V_Flag_reg
+            (rising edge-triggered flip-flop clocked by SYSCLK)
+  Path Group: SYSCLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  WB_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  ID_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  thumb              ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  IF_stage           ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW01_sub_5
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW_mult_uns_0
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+  EX_stage_DW01_sub_4
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock SYSCLK (rise edge)                            0.000000   0.000000
+  clock network delay (ideal)                         0.000000   0.000000
+  u_id/ID_Rm_Rs_reg_0_/CP (DFCNQD2BWP16P90LVT)        0.000000   0.000000 r
+  u_id/ID_Rm_Rs_reg_0_/Q (DFCNQD2BWP16P90LVT)         0.035076   0.035076 r
+  u_id/ID_Rm_Rs[0] (ID_stage)                         0.000000   0.035076 r
+  u_ex/ID_Rm_Rs[0] (EX_stage)                         0.000000   0.035076 r
+  u_ex/U3190/ZN (CKND1BWP16P90LVT)                    0.040316   0.075392 f
+  u_ex/U2538/ZN (CKND1BWP16P90LVT)                    0.021310   0.096702 r
+  u_ex/U1780/Z (BUFFD1BWP16P90LVT)                    0.118995   0.215697 r
+  u_ex/mult_917/b[0] (EX_stage_DW_mult_uns_0)         0.000000   0.215697 r
+  u_ex/mult_917/U1091/ZN (CKND1BWP16P90LVT)           0.113910   0.329607 f
+  u_ex/mult_917/U1220/ZN (OAI22D1BWP16P90)            0.046251   0.375858 r
+  u_ex/mult_917/U1219/ZN (XNR2D1BWP16P90)             0.040230   0.416089 f
+  u_ex/mult_917/U171/CO (HA1D2BWP16P90LVT)            0.016449   0.432537 f
+  u_ex/mult_917/U170/CO (HA1D2BWP16P90LVT)            0.013523   0.446060 f
+  u_ex/mult_917/U169/CO (HA1D2BWP16P90LVT)            0.012719   0.458779 f
+  u_ex/mult_917/U168/CO (FA1D1BWP16P90LVT)            0.025277   0.484057 f
+  u_ex/mult_917/U167/CO (FA1D1BWP16P90LVT)            0.027637   0.511693 f
+  u_ex/mult_917/U166/CO (FA1D1BWP16P90LVT)            0.027637   0.539330 f
+  u_ex/mult_917/U165/CO (FA1D1BWP16P90LVT)            0.027637   0.566967 f
+  u_ex/mult_917/U164/CO (FA1D1BWP16P90LVT)            0.027637   0.594603 f
+  u_ex/mult_917/U163/CO (FA1D1BWP16P90LVT)            0.027637   0.622240 f
+  u_ex/mult_917/U162/CO (FA1D1BWP16P90LVT)            0.027637   0.649877 f
+  u_ex/mult_917/U161/CO (FA1D1BWP16P90LVT)            0.027637   0.677513 f
+  u_ex/mult_917/U160/CO (FA1D1BWP16P90LVT)            0.027637   0.705150 f
+  u_ex/mult_917/U159/CO (FA1D1BWP16P90LVT)            0.027637   0.732787 f
+  u_ex/mult_917/U158/CO (FA1D1BWP16P90LVT)            0.027637   0.760423 f
+  u_ex/mult_917/U157/CO (FA1D1BWP16P90LVT)            0.027625   0.788048 f
+  u_ex/mult_917/U156/CO (FA1D1BWP16P90LVT)            0.027637   0.815685 f
+  u_ex/mult_917/U155/CO (FA1D1BWP16P90LVT)            0.027637   0.843322 f
+  u_ex/mult_917/U154/CO (FA1D1BWP16P90LVT)            0.027637   0.870958 f
+  u_ex/mult_917/U153/CO (FA1D1BWP16P90LVT)            0.027637   0.898595 f
+  u_ex/mult_917/U152/CO (FA1D1BWP16P90LVT)            0.027637   0.926232 f
+  u_ex/mult_917/U151/CO (FA1D1BWP16P90LVT)            0.027637   0.953868 f
+  u_ex/mult_917/U150/CO (FA1D1BWP16P90LVT)            0.027637   0.981505 f
+  u_ex/mult_917/U149/CO (FA1D1BWP16P90LVT)            0.027637   1.009142 f
+  u_ex/mult_917/U148/CO (FA1D1BWP16P90LVT)            0.027637   1.036778 f
+  u_ex/mult_917/U147/CO (FA1D1BWP16P90LVT)            0.027637   1.064415 f
+  u_ex/mult_917/U146/CO (FA1D1BWP16P90LVT)            0.027637   1.092052 f
+  u_ex/mult_917/U145/CO (FA1D1BWP16P90LVT)            0.027637   1.119688 f
+  u_ex/mult_917/U144/CO (FA1D1BWP16P90LVT)            0.027635   1.147323 f
+  u_ex/mult_917/U143/CO (FA1D1BWP16P90LVT)            0.027635   1.174959 f
+  u_ex/mult_917/U142/CO (FA1D1BWP16P90LVT)            0.027635   1.202594 f
+  u_ex/mult_917/U141/CO (FA1D1BWP16P90LVT)            0.025913   1.228507 f
+  u_ex/mult_917/U1186/ZN (XNR3D1BWP16P90)             0.053896   1.282403 r
+  u_ex/mult_917/U1075/Z (XOR4D1BWP16P90LVT)           0.044284   1.326687 f
+  u_ex/mult_917/product[31] (EX_stage_DW_mult_uns_0)  0.000000   1.326687 f
+  u_ex/U5319/ZN (AOI222D1BWP16P90)                    0.029737   1.356424 r
+  u_ex/U5321/ZN (ND4D1BWP16P90)                       0.027420   1.383844 f
+  u_ex/U5331/ZN (AOI22D1BWP16P90)                     0.019384   1.403228 r
+  u_ex/U5342/ZN (ND4D1BWP16P90)                       0.030977   1.434206 f
+  u_ex/U3620/ZN (OAI22D1BWP16P90LVT)                  0.024817   1.459023 r
+  u_ex/U3623/Z (XOR2D1BWP16P90LVT)                    0.020357   1.479379 f
+  u_ex/U3621/ZN (IOA22D1BWP16P90LVT)                  0.010292   1.489671 r
+  u_ex/V_Flag_reg/D (DFCNQD2BWP16P90LVT)              0.000000   1.489671 r
+  data arrival time                                              1.489671
+
+  clock SYSCLK (rise edge)                            1.520145   1.520145
+  clock network delay (ideal)                         0.000000   1.520145
+  u_ex/V_Flag_reg/CP (DFCNQD2BWP16P90LVT)             0.000000   1.520145 r
+  library setup time                                  -0.014944  1.505201
+  data required time                                             1.505201
+  --------------------------------------------------------------------------
+  data required time                                             1.505201
+  data arrival time                                              -1.489671
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.015530
+
+
+1

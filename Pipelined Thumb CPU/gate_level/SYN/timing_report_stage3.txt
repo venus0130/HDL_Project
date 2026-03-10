@@ -1,0 +1,100 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+        -sort_by group
+Design : thumb
+Version: T-2022.03
+Date   : Tue Nov 11 16:44:30 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: u_id/ID_Rm_Rs_reg_2_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_ex/Z_Flag_reg
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  thumb              ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                  0.000      0.000
+  clock network delay (ideal)                            0.200      0.200
+  u_id/ID_Rm_Rs_reg_2_/CP (DFCNQD2BWP16P90LVT)           0.000      0.200 r
+  u_id/ID_Rm_Rs_reg_2_/Q (DFCNQD2BWP16P90LVT)            0.102      0.302 f
+  u_id/ID_Rm_Rs[2] (ID_stage)                            0.000      0.302 f
+  u_ex/ID_Rm_Rs[2] (EX_stage)                            0.000      0.302 f
+  u_ex/U3616/Z (BUFFD1BWP16P90LVT)                       0.021      0.322 f
+  u_ex/U3180/ZN (CKND1BWP16P90LVT)                       0.147      0.470 r
+  u_ex/U19/ZN (CKND1BWP16P90LVT)                         0.266      0.736 f
+  u_ex/mult_917/b[2] (EX_stage_DW_mult_uns_0)            0.000      0.736 f
+  u_ex/mult_917/U1059/CO (FA1D1BWP16P90LVT)              0.065      0.800 f
+  u_ex/mult_917/U1058/CO (FA1D1BWP16P90LVT)              0.029      0.830 f
+  u_ex/mult_917/U1057/CO (FA1D1BWP16P90LVT)              0.029      0.859 f
+  u_ex/mult_917/U1056/CO (FA1D1BWP16P90LVT)              0.029      0.887 f
+  u_ex/mult_917/U1055/CO (FA1D1BWP16P90LVT)              0.028      0.916 f
+  u_ex/mult_917/U1054/CO (FA1D1BWP16P90LVT)              0.028      0.944 f
+  u_ex/mult_917/U1053/CO (FA1D1BWP16P90LVT)              0.029      0.973 f
+  u_ex/mult_917/U1052/CO (FA1D1BWP16P90LVT)              0.029      1.001 f
+  u_ex/mult_917/U1051/CO (FA1D1BWP16P90LVT)              0.028      1.029 f
+  u_ex/mult_917/U1050/CO (FA1D1BWP16P90LVT)              0.028      1.057 f
+  u_ex/mult_917/U1049/CO (FA1D1BWP16P90LVT)              0.028      1.085 f
+  u_ex/mult_917/U1048/S (FA1D1BWP16P90LVT)               0.049      1.134 r
+  u_ex/mult_917/U1255/ZN (AOI22D1BWP16P90)               0.020      1.154 f
+  u_ex/mult_917/U1254/ZN (OAI221D1BWP16P90)              0.017      1.172 r
+  u_ex/mult_917/U1253/ZN (XNR2D1BWP16P90)                0.039      1.211 f
+  u_ex/mult_917/U158/CO (FA1D1BWP16P90LVT)               0.030      1.241 f
+  u_ex/mult_917/U157/CO (FA1D1BWP16P90LVT)               0.028      1.269 f
+  u_ex/mult_917/U156/CO (FA1D1BWP16P90LVT)               0.028      1.296 f
+  u_ex/mult_917/U155/CO (FA1D1BWP16P90LVT)               0.028      1.324 f
+  u_ex/mult_917/U154/CO (FA1D1BWP16P90LVT)               0.028      1.352 f
+  u_ex/mult_917/U153/CO (FA1D1BWP16P90LVT)               0.028      1.379 f
+  u_ex/mult_917/U152/CO (FA1D1BWP16P90LVT)               0.028      1.407 f
+  u_ex/mult_917/U151/CO (FA1D1BWP16P90LVT)               0.028      1.435 f
+  u_ex/mult_917/U150/CO (FA1D1BWP16P90LVT)               0.028      1.462 f
+  u_ex/mult_917/U149/CO (FA1D1BWP16P90LVT)               0.028      1.490 f
+  u_ex/mult_917/U148/CO (FA1D1BWP16P90LVT)               0.028      1.518 f
+  u_ex/mult_917/U147/CO (FA1D1BWP16P90LVT)               0.028      1.545 f
+  u_ex/mult_917/U146/CO (FA1D1BWP16P90LVT)               0.028      1.573 f
+  u_ex/mult_917/U145/CO (FA1D1BWP16P90LVT)               0.028      1.600 f
+  u_ex/mult_917/U144/CO (FA1D1BWP16P90LVT)               0.028      1.628 f
+  u_ex/mult_917/U143/CO (FA1D1BWP16P90LVT)               0.028      1.656 f
+  u_ex/mult_917/U142/CO (FA1D1BWP16P90LVT)               0.028      1.683 f
+  u_ex/mult_917/U141/CO (FA1D1BWP16P90LVT)               0.026      1.709 f
+  u_ex/mult_917/U1182/ZN (XNR3D1BWP16P90)                0.054      1.763 r
+  u_ex/mult_917/U1181/Z (XOR4D1BWP16P90)                 0.068      1.830 f
+  u_ex/mult_917/product[31] (EX_stage_DW_mult_uns_0)     0.000      1.830 f
+  u_ex/U5287/ZN (AOI222D1BWP16P90)                       0.031      1.861 r
+  u_ex/U5289/ZN (ND4D1BWP16P90)                          0.027      1.889 f
+  u_ex/U5299/ZN (AOI22D1BWP16P90)                        0.019      1.908 r
+  u_ex/U5310/ZN (ND4D1BWP16P90)                          0.031      1.939 f
+  u_ex/U3606/ZN (OAI22D1BWP16P90LVT)                     0.022      1.961 r
+  u_ex/U3177/ZN (ND3D1BWP16P90LVT)                       0.013      1.974 f
+  u_ex/U3175/ZN (NR4D1BWP16P90LVT)                       0.015      1.989 r
+  u_ex/U3608/ZN (AOI31D1BWP16P90LVT)                     0.013      2.002 f
+  u_ex/U3607/ZN (IOA22D1BWP16P90LVT)                     0.011      2.013 r
+  u_ex/Z_Flag_reg/D (DFCNQD2BWP16P90LVT)                 0.000      2.013 r
+  data arrival time                                                 2.013
+
+  clock clk (rise edge)                                  2.500      2.500
+  clock network delay (ideal)                            0.200      2.700
+  clock uncertainty                                     -0.020      2.680
+  u_ex/Z_Flag_reg/CP (DFCNQD2BWP16P90LVT)                0.000      2.680 r
+  library setup time                                    -0.005      2.675
+  data required time                                                2.675
+  --------------------------------------------------------------------------
+  data required time                                                2.675
+  data arrival time                                                -2.013
+  --------------------------------------------------------------------------
+  slack (MET)                                                       0.662
+
+
+1

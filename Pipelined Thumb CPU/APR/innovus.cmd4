@@ -1,0 +1,93 @@
+#######################################################
+#                                                     
+#  Innovus Command Logging File                     
+#  Created on Wed Nov 12 21:22:16 2025                
+#                                                     
+#######################################################
+
+#@(#)CDS: Innovus v21.17-s075_1 (64bit) 03/15/2023 11:17 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: NanoRoute 21.17-s075_1 NR230308-2354/21_17-UB (database version 18.20.604) {superthreading v2.17}
+#@(#)CDS: AAE 21.17-s026 (64bit) 03/15/2023 (Linux 3.10.0-693.el7.x86_64)
+#@(#)CDS: CTE 21.17-s025_1 () Mar 14 2023 11:00:06 ( )
+#@(#)CDS: SYNTECH 21.17-s007_1 () Feb 20 2023 06:56:35 ( )
+#@(#)CDS: CPE v21.17-s068
+#@(#)CDS: IQuantus/TQuantus 21.1.1-s939 (64bit) Wed Nov 9 09:34:24 PST 2022 (Linux 3.10.0-693.el7.x86_64)
+
+read_db dbs/route.enc
+get_db add_fillers_cells
+add_fillers -base_cells FILL64BWP16P90 DCAP32BWP16P90 DCAP16BWP16P90 DCAP8BWP16P90 DCAP4BWP16P90 FILL2BWP16P90 FILL2BWP16P90LVT FILL1BWP16P90 FILL1BWP16P90LVT -prefix FILLER
+#@ source lab_script/post_via_drop.tcl
+#@ Begin verbose source (pre): source lab_script/post_via_drop.tcl
+set_db generate_special_via_rule_preference default
+select_routes -shapes stripe -layer M2 -sub_class "manual_rail"
+update_power_vias -bottom_layer M1 -top_layer M2 -selected_wires 1 -add_vias 1 -orthogonal_only 0 -via_using_exact_crossover_size 1 -skip_via_on_pin {pad cover standardcell}  -skip_via_on_wire_shape {Blockring Blockwire Iowire Padring Ring Fillwire Noshape} -user_class "VIA12_Manual" -split_long_via {0.2 0.2 -1 -1}
+update_power_vias -bottom_layer M2 -top_layer M3 -selected_wires 1 -add_vias 1 -orthogonal_only 1 -via_using_exact_crossover_size 1 -skip_via_on_pin {pad cover standardcell}  -skip_via_on_wire_shape {Blockwire Iowire Padring Ring Fillwire Noshape}   -user_class "VIA23_Manual"
+#@ End verbose source: lab_script/post_via_drop.tcl
+set_db check_drc_limit 10000
+check_drc
+#@ source lab_script/fix_manual_via12.tcl
+#@ Begin verbose source (pre): source lab_script/fix_manual_via12.tcl
+set errors [get_db current_design .markers -if {.subtype == Cut_Spacing}]
+foreach marker $errors {
+   set mbox [get_db $marker .bbox]
+   foreach via [get_obj_in_area -areas $mbox -obj_type special_via] {
+      if { [get_db $via .user_class] == "VIA12_Manual" } {
+         delete_obj $via
+      }
+   }
+}
+#@ End verbose source: lab_script/fix_manual_via12.tcl
+fix_manual_via12.tcl
+set_db check_drc_disable_rules {}
+set_db check_drc_ndr_spacing auto
+set_db check_drc_check_only default
+set_db check_drc_inside_via_def true
+set_db check_drc_exclude_pg_net false
+set_db check_drc_ignore_trial_route false
+set_db check_drc_ignore_cell_blockage false
+set_db check_drc_use_min_spacing_on_block_obs auto
+set_db check_drc_report thumb.drc.rpt
+set_db check_drc_limit 10000
+check_drc
+set_db check_drc_area {0 0 0 0}
+check_connectivity -type regular -ignore_dangling_wires -error 1000 -warning 50
+#@ source lab_script/write_netlist.tcl
+#@ Begin verbose source (pre): source lab_script/write_netlist.tcl
+delete_empty_hinsts
+write_netlist outputs/FMA_pipe_pr.v
+set TAP_CELL_LIST [get_db [get_db base_cells TAP_*] .name]
+set BOUNDARY_CELL_LIST [get_db [get_db base_cells BOUNDARY_*] .name]
+set DECAP_CELL_LIST [get_db [get_db base_cells DCAP_*] .name]
+set PVDD_CELL_LIST [get_db [get_db base_cells PVDD*] .name]
+set FILLER_CELL_LIST [get_db [get_db base_cells FILL*] .name]
+set PFILLER_CELL_LIST [get_db [get_db base_cells PFILL*] .name]
+set PCORNER_CELL_LIST [get_db [get_db base_cells PCORNER*] .name]
+write_netlist -include_pg_ports  -include_phys_cells "$TAP_CELL_LIST $BOUNDARY_CELL_LIST $DECAP_CELL_LIST $PVDD_CELL_LIST $FILLER_CELL_LIST $PFILLER_CELL_LIST $PCORNER_CELL_LIST" outputs/FMA_pipe_pg.v
+#@ End verbose source: lab_script/write_netlist.tcl
+#@ source lab_script/write_sdf.tcl
+#@ Begin verbose source (pre): source lab_script/write_sdf.tcl
+write_sdf outputs/FMA_pipe_ff0p88v125c.sdf -max_view AV_func_ff0p88v125c -typical_view AV_func_ff0p88v125c -min_view  AV_func_ff0p88v125c -map_removal -recompute_delaycal
+write_sdf outputs/FMA_pipe_ss0p72vm40c.sdf -max_view AV_func_ss0p72vm40c -typical_view AV_func_ss0p72vm40c -min_view  AV_func_ss0p72vm40c -map_removal -recompute_delaycal
+#@ End verbose source: lab_script/write_sdf.tcl
+#@ source lab_script/write_stream.tcl
+#@ Begin verbose source (pre): source lab_script/write_stream.tcl
+set_db write_stream_text_size 10
+set streamOutMapLink /cad/CBDK/ADFP/Executable_Package/Collaterals/Tech/APR/N16ADFP_APR_Innovus/N16ADFP_APR_Innovus_Gdsout_11M.10a.map
+set_db write_stream_text_size 10
+if {! [file exists stream_out_map]} {...}
+write_stream outputs/FMA_pipe.gds -map_file stream_out_map -lib_name DesignLib \
+      -merge { \
+            /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/GDS/N16ADFP_StdCell.gds      \
+      } \
+      -uniquify_cell_names -unit 1000 -mode all -report_file write_stream.log
+#@ End verbose source: lab_script/write_stream.tcl
+write_db dbs/post_processing.enc
+gui_select -point {151.00250 164.19900}
+gui_select -point {136.89250 141.37400}
+gui_select -point {126.66000 127.55800}
+gui_deselect -all
+gui_select -point {35.93350 264.63500}
+gui_select -point {113.68600 254.65950}
+gui_select -point {-80.17200 125.29500}
+write_db dbs/finish.enc
+gui_select -point {60.66250 157.56950}

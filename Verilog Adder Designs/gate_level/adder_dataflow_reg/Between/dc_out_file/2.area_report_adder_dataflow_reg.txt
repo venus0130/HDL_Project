@@ -1,0 +1,45 @@
+ 
+****************************************
+Report : area
+Design : adder_dataflow_reg
+Version: V-2023.12
+Date   : Thu Oct  9 17:37:59 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                          263
+Number of nets:                           524
+Number of cells:                          295
+Number of combinational cells:            260
+Number of sequential cells:                33
+Number of macros/black boxes:               0
+Number of buf/inv:                         36
+Number of references:                       4
+
+Combinational area:                 77.293442
+Buf/Inv area:                        5.598720
+Noncombinational area:              30.792960
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   108.086402
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -----------------------------
+adder_dataflow_reg                 108.0864    100.0    0.2592    30.7930  0.0000  adder_dataflow_reg
+add_0_root_add_0_root_add_10_2      50.5440     46.8   50.5440     0.0000  0.0000  adder_dataflow_reg_DW01_add_5
+add_1_root_add_0_root_add_10_2      26.4902     24.5   26.4902     0.0000  0.0000  adder_dataflow_reg_DW01_add_4
+--------------------------------  ---------  -------  --------  ---------  ------  -----------------------------
+Total                                                  77.2934    30.7930  0.0000
+
+1

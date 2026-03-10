@@ -1,0 +1,109 @@
+ 
+****************************************
+Report : area
+Design : adder_structure_reg
+Version: V-2023.12
+Date   : Wed Oct  8 18:25:00 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                          456
+Number of nets:                           670
+Number of cells:                          313
+Number of combinational cells:            214
+Number of sequential cells:                33
+Number of macros/black boxes:               0
+Number of buf/inv:                        112
+Number of references:                      34
+
+Combinational area:                 92.534402
+Buf/Inv area:                       28.045441
+Noncombinational area:              30.792960
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   123.327363
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------
+adder_structure_reg                123.3274    100.0    0.0000     0.0000  0.0000  adder_structure_reg
+REG_0__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_0
+REG_10__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_23
+REG_11__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_22
+REG_12__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_21
+REG_13__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_20
+REG_14__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_19
+REG_15__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_18
+REG_16__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_17
+REG_17__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_16
+REG_18__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_15
+REG_19__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_14
+REG_1__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_32
+REG_20__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_13
+REG_21__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_12
+REG_22__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_11
+REG_23__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_10
+REG_24__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_9
+REG_25__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_8
+REG_26__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_7
+REG_27__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_6
+REG_28__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_5
+REG_29__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_4
+REG_2__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_31
+REG_30__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_3
+REG_31__reg_s                        0.9331      0.8    0.0000     0.9331  0.0000  D_FF_2
+REG_3__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_30
+REG_4__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_29
+REG_5__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_28
+REG_6__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_27
+REG_7__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_26
+REG_8__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_25
+REG_9__reg_s                         0.9331      0.8    0.0000     0.9331  0.0000  D_FF_24
+reg_co                               0.9331      0.8    0.0000     0.9331  0.0000  D_FF_1
+u_adder                             92.5344     75.0    1.0368     0.0000  0.0000  adder_structure
+u_adder/FA_CHAIN_0__fa_inst          2.5402      2.1    2.5402     0.0000  0.0000  FA_0
+u_adder/FA_CHAIN_10__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_22
+u_adder/FA_CHAIN_11__fa_inst         2.3846      1.9    2.3846     0.0000  0.0000  FA_21
+u_adder/FA_CHAIN_12__fa_inst         2.4883      2.0    2.4883     0.0000  0.0000  FA_20
+u_adder/FA_CHAIN_13__fa_inst         2.2810      1.8    2.2810     0.0000  0.0000  FA_19
+u_adder/FA_CHAIN_14__fa_inst         2.9030      2.4    2.9030     0.0000  0.0000  FA_18
+u_adder/FA_CHAIN_15__fa_inst         2.7475      2.2    2.7475     0.0000  0.0000  FA_17
+u_adder/FA_CHAIN_16__fa_inst         2.7475      2.2    2.7475     0.0000  0.0000  FA_16
+u_adder/FA_CHAIN_17__fa_inst         2.6438      2.1    2.6438     0.0000  0.0000  FA_15
+u_adder/FA_CHAIN_18__fa_inst         2.2810      1.8    2.2810     0.0000  0.0000  FA_14
+u_adder/FA_CHAIN_19__fa_inst         2.1254      1.7    2.1254     0.0000  0.0000  FA_13
+u_adder/FA_CHAIN_1__fa_inst          3.7843      3.1    3.7843     0.0000  0.0000  FA_31
+u_adder/FA_CHAIN_20__fa_inst         2.1254      1.7    2.1254     0.0000  0.0000  FA_12
+u_adder/FA_CHAIN_21__fa_inst         3.0586      2.5    3.0586     0.0000  0.0000  FA_11
+u_adder/FA_CHAIN_22__fa_inst         2.5920      2.1    2.5920     0.0000  0.0000  FA_10
+u_adder/FA_CHAIN_23__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_9
+u_adder/FA_CHAIN_24__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_8
+u_adder/FA_CHAIN_25__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_7
+u_adder/FA_CHAIN_26__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_6
+u_adder/FA_CHAIN_27__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_5
+u_adder/FA_CHAIN_28__fa_inst         3.1104      2.5    3.1104     0.0000  0.0000  FA_4
+u_adder/FA_CHAIN_29__fa_inst         2.9030      2.4    2.9030     0.0000  0.0000  FA_3
+u_adder/FA_CHAIN_2__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_30
+u_adder/FA_CHAIN_30__fa_inst         2.5920      2.1    2.5920     0.0000  0.0000  FA_2
+u_adder/FA_CHAIN_31__fa_inst         2.6438      2.1    2.6438     0.0000  0.0000  FA_1
+u_adder/FA_CHAIN_3__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_29
+u_adder/FA_CHAIN_4__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_28
+u_adder/FA_CHAIN_5__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_27
+u_adder/FA_CHAIN_6__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_26
+u_adder/FA_CHAIN_7__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_25
+u_adder/FA_CHAIN_8__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_24
+u_adder/FA_CHAIN_9__fa_inst          3.1104      2.5    3.1104     0.0000  0.0000  FA_23
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------
+Total                                                  92.5344    30.7930  0.0000
+
+1

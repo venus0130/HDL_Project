@@ -1,0 +1,53 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : add_sub_1
+Version: T-2022.03
+Date   : Thu Oct 16 15:23:23 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: b[0] (input port clocked by clk)
+  Endpoint: d[7] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  add_sub_1          ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  input external delay                 0.000000   0.000000 f
+  b[0] (in)                            0.000000   0.000000 f
+  U18/ZN (CKND1BWP16P90LVT)            0.004864   0.004864 r
+  U37/Z (XOR2D1BWP16P90)               0.031638   0.036502 f
+  U13/Z (AO22D1BWP16P90LVT)            0.021826   0.058328 f
+  add_4/B[1] (add_sub_1_DW01_add_0)    0.000000   0.058328 f
+  add_4/U1_1/CO (FA1D1BWP16P90LVT)     0.028144   0.086472 f
+  add_4/U1_2/CO (FA1D1BWP16P90LVT)     0.027612   0.114083 f
+  add_4/U1_3/CO (FA1D1BWP16P90LVT)     0.027625   0.141708 f
+  add_4/U1_4/CO (FA1D1BWP16P90LVT)     0.027625   0.169333 f
+  add_4/U1_5/CO (FA1D1BWP16P90LVT)     0.027625   0.196958 f
+  add_4/U1_6/CO (FA1D1BWP16P90LVT)     0.027625   0.224583 f
+  add_4/U1_7/S (FA1D1BWP16P90LVT)      0.036372   0.260955 r
+  add_4/SUM[7] (add_sub_1_DW01_add_0)  0.000000   0.260955 r
+  d[7] (out)                           0.000000   0.260955 r
+  data arrival time                               0.260955
+
+  max_delay                            1.000000   1.000000
+  output external delay                0.000000   1.000000
+  data required time                              1.000000
+  -----------------------------------------------------------
+  data required time                              1.000000
+  data arrival time                               -0.260955
+  -----------------------------------------------------------
+  slack (MET)                                     0.739046
+
+
+1

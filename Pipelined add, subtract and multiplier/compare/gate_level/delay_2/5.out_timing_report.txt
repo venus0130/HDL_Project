@@ -1,0 +1,71 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : multiply_add_common_factor
+Version: T-2022.03
+Date   : Thu Oct 16 16:12:48 2025
+****************************************
+
+Operating Conditions: ss0p72vm40c   Library: N16ADFP_StdCellss0p72vm40c_ccs
+Wire Load Model Mode: top
+
+  Startpoint: a[0] (input port clocked by clk)
+  Endpoint: d[15] (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  multiply_add_common_factor
+                     ZeroWireload          N16ADFP_StdCellss0p72vm40c_ccs
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  input external delay                                    0.00       0.00 f
+  a[0] (in)                                               0.00       0.00 f
+  add_2/A[0] (multiply_add_common_factor_DW01_add_0)      0.00       0.00 f
+  add_2/U1/Z (AN2D1BWP16P90LVT)                           0.01       0.01 f
+  add_2/U1_1/CO (FA1D1BWP16P90LVT)                        0.03       0.04 f
+  add_2/U1_2/CO (FA1D1BWP16P90LVT)                        0.03       0.06 f
+  add_2/U1_3/CO (FA1D1BWP16P90LVT)                        0.03       0.09 f
+  add_2/U1_4/CO (FA1D1BWP16P90LVT)                        0.03       0.12 f
+  add_2/U1_5/CO (FA1D1BWP16P90LVT)                        0.03       0.15 f
+  add_2/U1_6/CO (FA1D1BWP16P90LVT)                        0.03       0.17 f
+  add_2/U1_7/S (FA1D1BWP16P90LVT)                         0.04       0.21 r
+  add_2/SUM[7] (multiply_add_common_factor_DW01_add_0)
+                                                          0.00       0.21 r
+  mult_2/a[7] (multiply_add_common_factor_DW_mult_uns_0)
+                                                          0.00       0.21 r
+  mult_2/U156/ZN (CKND1BWP16P90LVT)                       0.02       0.23 f
+  mult_2/U182/ZN (NR2D1BWP16P90)                          0.02       0.25 r
+  mult_2/U48/S (FA1D1BWP16P90LVT)                         0.04       0.30 f
+  mult_2/U45/S (FA1D1BWP16P90LVT)                         0.04       0.34 r
+  mult_2/U44/S (FA1D1BWP16P90LVT)                         0.04       0.38 f
+  mult_2/U10/CO (FA1D1BWP16P90LVT)                        0.03       0.41 f
+  mult_2/U9/CO (FA1D1BWP16P90LVT)                         0.03       0.43 f
+  mult_2/U8/CO (FA1D1BWP16P90LVT)                         0.03       0.46 f
+  mult_2/U7/CO (FA1D1BWP16P90LVT)                         0.03       0.49 f
+  mult_2/U6/CO (FA1D1BWP16P90LVT)                         0.03       0.52 f
+  mult_2/U5/CO (FA1D1BWP16P90LVT)                         0.03       0.54 f
+  mult_2/U4/CO (FA1D1BWP16P90LVT)                         0.03       0.57 f
+  mult_2/U3/CO (FA1D1BWP16P90LVT)                         0.02       0.59 f
+  mult_2/U173/Z (XOR3D1BWP16P90)                          0.06       0.65 f
+  mult_2/product[15] (multiply_add_common_factor_DW_mult_uns_0)
+                                                          0.00       0.65 f
+  d[15] (out)                                             0.00       0.65 f
+  data arrival time                                                  0.65
+
+  max_delay                                               1.00       1.00
+  output external delay                                   0.00       1.00
+  data required time                                                 1.00
+  --------------------------------------------------------------------------
+  data required time                                                 1.00
+  data arrival time                                                 -0.65
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.35
+
+
+1

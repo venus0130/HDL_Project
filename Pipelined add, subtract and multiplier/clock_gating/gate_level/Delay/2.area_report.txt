@@ -1,0 +1,48 @@
+ 
+****************************************
+Report : area
+Design : hw2_clock_gating
+Version: T-2022.03
+Date   : Wed Oct 29 18:33:28 2025
+****************************************
+
+Library(s) Used:
+
+    N16ADFP_StdCellss0p72vm40c_ccs (File: /cad/CBDK/ADFP/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCellss0p72vm40c_ccs.db)
+
+Number of ports:                          189
+Number of nets:                           577
+Number of cells:                          371
+Number of combinational cells:            332
+Number of sequential cells:                34
+Number of macros/black boxes:               0
+Number of buf/inv:                         45
+Number of references:                       4
+
+Combinational area:                122.705282
+Buf/Inv area:                        9.227520
+Noncombinational area:              38.465281
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                   161.170563
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------------------------
+hw2_clock_gating                   161.1706    100.0    1.6589     0.0000  0.0000  hw2_clock_gating
+u_s1                                32.8666     20.4    1.3997    18.2477  0.0000  stage1_addsub_cg
+u_s1/clk_gate_C73                    0.8294      0.5    0.0000     0.8294  0.0000  SNPS_CLOCK_GATE_HIGH_stage1_addsub_cg
+u_s1/r368                           12.3898      7.7   12.3898     0.0000  0.0000  stage1_addsub_cg_DW01_addsub_0
+u_s2                               126.6451     78.6    5.3395    19.3882  0.0000  stage2_mul_out
+u_s2/mult_38                       101.9174     63.2  101.9174     0.0000  0.0000  stage2_mul_out_DW_mult_uns_2
+--------------------------------  ---------  -------  --------  ---------  ------  -------------------------------------
+Total                                                 122.7053    38.4653  0.0000
+
+1
